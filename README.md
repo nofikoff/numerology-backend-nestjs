@@ -1,98 +1,231 @@
-<p align="center">
-  <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+# Numerology Compatibility API
 
-[circleci-image]: https://img.shields.io/circleci/build/github/nestjs/nest/master?token=abc123def456
-[circleci-url]: https://circleci.com/gh/nestjs/nest
+A high-performance REST API built with NestJS for calculating numerological compatibility between two people based on their birth dates. The system generates detailed PDF reports with personalized interpretations in multiple languages.
 
-  <p align="center">A progressive <a href="http://nodejs.org" target="_blank">Node.js</a> framework for building efficient and scalable server-side applications.</p>
-    <p align="center">
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/v/@nestjs/core.svg" alt="NPM Version" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/l/@nestjs/core.svg" alt="Package License" /></a>
-<a href="https://www.npmjs.com/~nestjscore" target="_blank"><img src="https://img.shields.io/npm/dm/@nestjs/common.svg" alt="NPM Downloads" /></a>
-<a href="https://circleci.com/gh/nestjs/nest" target="_blank"><img src="https://img.shields.io/circleci/build/github/nestjs/nest/master" alt="CircleCI" /></a>
-<a href="https://discord.gg/G7Qnnhy" target="_blank"><img src="https://img.shields.io/badge/discord-online-brightgreen.svg" alt="Discord"/></a>
-<a href="https://opencollective.com/nest#backer" target="_blank"><img src="https://opencollective.com/nest/backers/badge.svg" alt="Backers on Open Collective" /></a>
-<a href="https://opencollective.com/nest#sponsor" target="_blank"><img src="https://opencollective.com/nest/sponsors/badge.svg" alt="Sponsors on Open Collective" /></a>
-  <a href="https://paypal.me/kamilmysliwiec" target="_blank"><img src="https://img.shields.io/badge/Donate-PayPal-ff3f59.svg" alt="Donate us"/></a>
-    <a href="https://opencollective.com/nest#sponsor"  target="_blank"><img src="https://img.shields.io/badge/Support%20us-Open%20Collective-41B883.svg" alt="Support us"></a>
-  <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
-</p>
-  <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
-  [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
+## Project Overview
 
-## Description
+This project demonstrates a complete migration from Laravel to NestJS, maintaining 100% API compatibility while modernizing the architecture. It showcases advanced backend development skills including:
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+- Complex algorithmic calculations (numerology matrix generation)
+- PDF generation with Puppeteer/Chromium
+- Multi-language support (i18n)
+- Payment gateway integrations (Stripe, Monobank)
+- Asynchronous job processing with Bull queues
+- Production-ready Docker deployment
 
-## Project setup
+## Key Features
 
-```bash
-$ npm install
+### Numerological Calculation Engine
+
+The core algorithm generates a **compatibility matrix** consisting of 4 composites, each containing 13 positions derived from the birth dates:
+
+1. **General Composite** - Overall compatibility assessment
+2. **Physical Composite** - Physical and intimate compatibility
+3. **Emotional Composite** - Emotional resonance between partners
+4. **Spiritual Composite** - Spiritual and intellectual harmony
+
+Each position is calculated through a proprietary algorithm that:
+- Converts dates to numerical values using digit collapse
+- Generates position values through cross-multiplication
+- Collapses results to the 1-22 range (Tarot arcana mapping)
+- Detects "reversed" positions for nuanced interpretations
+
+### Report Tiers
+
+| Tier | Positions | Description |
+|------|-----------|-------------|
+| Free | 3 | General composite overview |
+| Standard | 8 | All composites, basic interpretation |
+| Premium | 13 | Full analysis with detailed descriptions |
+
+### PDF Generation
+
+The system generates beautiful PDF reports using:
+- **Puppeteer** with headless Chromium for HTML-to-PDF conversion
+- Custom **HTML templates** with embedded CSS styling
+- **Variable fonts** (Noto Sans) for consistent cross-platform rendering
+- **Emoji support** (Twemoji Mozilla) for decorative elements
+
+### Multi-language Support
+
+Full i18n implementation supporting:
+- English (en)
+- Ukrainian (uk)
+- Russian (ru)
+
+Translations cover:
+- API messages and errors
+- PDF report content
+- Position titles and descriptions (78 unique entries per language)
+
+## Technical Architecture
+
+```
+src/
+├── calculations/      # Main API module
+├── numerology/        # Core calculation algorithm
+├── payments/          # Payment processing
+│   └── gateways/      # Stripe, Monobank implementations
+├── pdf/               # PDF generation service
+├── queue/             # Bull job processors
+├── i18n/              # Translation service
+├── partner/           # Partner API (X-API-Key auth)
+├── webhooks/          # Payment webhook handlers
+├── prisma/            # Database service
+├── common/            # Guards, interceptors, validators
+└── config/            # Configuration modules
 ```
 
-## Compile and run the project
+## API Endpoints
+
+### Public API (`/api/v1`)
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/calculate/free` | Create free calculation |
+| POST | `/calculate/paid` | Create paid calculation |
+| GET | `/calculations/:id` | Get calculation details |
+| GET | `/calculations/:secretCode/pdf` | Download PDF report |
+| GET | `/calculations/:secretCode/preview` | HTML preview |
+| POST | `/calculations/send-email` | Send report via email |
+| GET | `/payments/:id/status` | Check payment status |
+| POST | `/webhooks/:gateway` | Payment webhook handler |
+
+### Partner API (`/api/partner`)
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/calculate` | Create partner calculation |
+| GET | `/usage` | Get API key usage statistics |
+
+### Documentation
+
+- **Swagger UI**: `/api/docs` - Interactive API documentation
+
+## Technology Stack
+
+### Core
+- **NestJS** - Progressive Node.js framework
+- **TypeScript** - Strict mode enabled
+- **Prisma 7** - Next-generation ORM with MariaDB adapter
+
+### Infrastructure
+- **Docker** - Containerized deployment
+- **Redis** - Caching and queue backend
+- **MariaDB** - Primary database
+- **Nginx** - Reverse proxy
+
+### Processing
+- **Bull** - Redis-based job queues
+- **Puppeteer** - Headless browser automation
+- **Nodemailer** - Email delivery
+
+### Payments
+- **Stripe** - International payments
+- **Monobank** - Ukrainian payment gateway with ECDSA signature verification
+
+### Quality
+- **Jest** - Unit and integration testing
+- **Swagger/OpenAPI** - API documentation
+- **class-validator** - DTO validation
+
+## Most Challenging Aspects
+
+### 1. Prisma 7 Migration
+
+Prisma 7 introduced breaking changes requiring:
+- Driver adapter pattern (`@prisma/adapter-mariadb`) instead of direct URL configuration
+- New configuration approach via `prisma.config.ts`
+- Updated client initialization patterns
+
+### 2. Numerology Algorithm
+
+The compatibility calculation algorithm required careful implementation:
+- Precise date-to-number conversion with proper digit collapse
+- Cross-multiplication matrix generation
+- Position reversal detection logic
+- Edge case handling for "master numbers" (11, 22)
+
+### 3. PDF Generation in Docker
+
+Chromium PDF generation in Alpine Linux containers required:
+- Custom font installation for consistent rendering
+- Memory configuration (`shm_size: 2gb`) for Chromium
+- Sandbox disabling for container environments
+- COLR/CPAL emoji font format (Twemoji Mozilla) for correct PDF emoji rendering
+
+### 4. Payment Gateway Integration
+
+Monobank integration includes:
+- ECDSA signature verification using Monobank's public key
+- Invoice creation and status tracking
+- Webhook processing with cryptographic validation
+
+## Local Development
 
 ```bash
-# development
-$ npm run start
+# Install dependencies
+npm install
 
-# watch mode
-$ npm run start:dev
+# Generate Prisma client
+npx prisma generate
 
-# production mode
-$ npm run start:prod
+# Start development server
+npm run start:dev
+
+# Run tests
+npm run test
 ```
 
-## Run tests
+## Docker Deployment
 
 ```bash
-# unit tests
-$ npm run test
+# Build and start all services
+docker-compose up -d
 
-# e2e tests
-$ npm run test:e2e
+# View logs
+docker logs app.numerology-nestjs
 
-# test coverage
-$ npm run test:cov
+# Push database schema
+npx prisma db push
 ```
 
-## Deployment
+## Environment Variables
 
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
+```env
+# Database
+DATABASE_URL=mysql://user:password@host:3306/database
 
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
+# Application
+APP_URL=http://localhost:3000
+FRONTEND_URL=http://localhost:8080
+ALLOWED_FRONTEND_DOMAINS=localhost
 
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
+# Redis
+REDIS_HOST=localhost
+REDIS_PORT=6379
+
+# Payments
+PAYMENT_GATEWAY=monobank
+STRIPE_SECRET=sk_test_xxx
+MONOBANK_TOKEN=xxx
 ```
 
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
+## Performance Considerations
 
-## Resources
+- **Connection pooling** via MariaDB adapter (10 connections default)
+- **Queue-based PDF generation** to avoid blocking requests
+- **HTML caching** for repeated PDF generations
+- **Efficient database queries** with Prisma's query optimization
 
-Check out a few resources that may come in handy when working with NestJS:
+## Security Features
 
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
-
-## Support
-
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
-
-## Stay in touch
-
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
+- Input validation with class-validator
+- SQL injection prevention via Prisma ORM
+- CORS configuration with domain whitelisting
+- API key authentication for partner endpoints
+- Webhook signature verification for payments
 
 ## License
 
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+MIT
