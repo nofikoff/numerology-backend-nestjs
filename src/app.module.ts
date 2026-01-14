@@ -6,6 +6,7 @@ import { PrismaModule } from './prisma/prisma.module';
 import { I18nModule } from './i18n';
 import { NumerologyModule } from './numerology';
 import { ApiKeysModule } from './api-keys';
+import { CommonModule } from './common';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -16,6 +17,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     }),
     PrismaModule,
     I18nModule,
+    CommonModule,
     NumerologyModule,
     ApiKeysModule,
   ],
