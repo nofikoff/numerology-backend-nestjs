@@ -12,6 +12,7 @@ import { PaymentsModule } from './payments';
 import { QueueModule } from './queue';
 import { PdfModule } from './pdf';
 import { MailModule } from './mail';
+import { PartnerModule } from './partner';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -30,6 +31,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     QueueModule,
     PdfModule,
     MailModule,
+    PartnerModule,
   ],
   controllers: [AppController],
   providers: [AppService],
