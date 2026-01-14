@@ -9,6 +9,7 @@ import { ApiKeysModule } from './api-keys';
 import { CommonModule } from './common';
 import { CalculationsModule } from './calculations';
 import { PaymentsModule } from './payments';
+import { QueueModule } from './queue';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -24,6 +25,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     ApiKeysModule,
     CalculationsModule,
     PaymentsModule,
+    QueueModule,
   ],
   controllers: [AppController],
   providers: [AppService],
