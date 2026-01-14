@@ -3,6 +3,7 @@ import { Logger } from '@nestjs/common';
 import type { Job } from 'bull';
 import { QUEUE_NAMES } from '../queue.module';
 import { PrismaService } from '../../prisma/prisma.service';
+import { PdfService } from '../../pdf';
 
 export interface PdfGenerationJobData {
   calculationId: number;
@@ -13,7 +14,10 @@ export interface PdfGenerationJobData {
 export class PdfGenerationProcessor {
   private readonly logger = new Logger(PdfGenerationProcessor.name);
 
-  constructor(private prisma: PrismaService) {}
+  constructor(
+    private prisma: PrismaService,
+    private pdfService: PdfService,
+  ) {}
 
   @Process()
   async handlePdfGeneration(job: Job<PdfGenerationJobData>): Promise<void> {
@@ -31,14 +35,14 @@ export class PdfGenerationProcessor {
         return;
       }
 
-      // TODO: Integrate with PdfService when implemented
-      // const pdfPath = await this.pdfService.generateReport(calculation);
-      // await this.prisma.calculation.update({
-      //   where: { id: calculation.id },
-      //   data: { pdfPath },
-      // });
+      const pdfPath = await this.pdfService.generateReport(calculation);
 
-      this.logger.log(`PDF generation completed for calculation: ${calculationId}`);
+      await this.prisma.calculation.update({
+        where: { id: calculation.id },
+        data: { pdfPath },
+      });
+
+      this.logger.log(`PDF generation completed for calculation: ${calculationId}, path: ${pdfPath}`);
     } catch (error) {
       this.logger.error(`PDF generation failed for calculation: ${calculationId}`, error);
       throw error;

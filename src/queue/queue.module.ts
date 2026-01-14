@@ -1,10 +1,12 @@
-import { Module } from '@nestjs/common';
+import { Module, forwardRef } from '@nestjs/common';
 import { BullModule } from '@nestjs/bull';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { PdfGenerationProcessor } from './processors/pdf-generation.processor';
 import { EmailProcessor } from './processors/email.processor';
 import { PaymentWebhookProcessor } from './processors/payment-webhook.processor';
 import { PrismaModule } from '../prisma/prisma.module';
+import { PdfModule } from '../pdf';
+import { NumerologyModule } from '../numerology';
 
 export const QUEUE_NAMES = {
   PDF_GENERATION: 'pdf-generation',
@@ -30,6 +32,8 @@ export const QUEUE_NAMES = {
       { name: QUEUE_NAMES.PAYMENT_WEBHOOK },
     ),
     PrismaModule,
+    forwardRef(() => PdfModule),
+    NumerologyModule,
   ],
   providers: [PdfGenerationProcessor, EmailProcessor, PaymentWebhookProcessor],
   exports: [BullModule],
