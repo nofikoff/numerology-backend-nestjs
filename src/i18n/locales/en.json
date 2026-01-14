@@ -1,0 +1,1835 @@
+{
+  "api": {
+    "messages": {
+      "calculation_completed": "Calculation completed. PDF report is being generated and will be available shortly.",
+      "calculation_created": "Calculation created. Please complete the payment.",
+      "pdf_will_be_sent": "PDF report will be sent to your email shortly."
+    }
+  },
+  "mail": {
+    "report_ready_subject": "Your Numerology Report is Ready",
+    "report_filename": "numerology-report.pdf",
+    "title": "Your Numerology Report",
+    "greeting": "Hello!",
+    "report_ready_title": "🔮 Your Report is Ready!",
+    "intro_free": "Your numerology compatibility report is ready! We've analyzed the birth dates and prepared a <strong>basic analysis</strong> with the first three key positions.",
+    "intro_standard": "Your numerology compatibility report is ready! We've analyzed the birth dates and prepared a <strong>detailed analysis</strong> with seven compatibility positions.",
+    "intro_premium": "Your numerology compatibility report is ready! We've analyzed the birth dates and prepared a <strong>complete premium analysis</strong> with all nine positions.",
+    "date_1": "Date 1:",
+    "date_2": "Date 2:",
+    "type": "Type:",
+    "pdf_attachment": "The complete report is attached in PDF format. Open it to discover the details of your compatibility!",
+    "upgrade_cta_title": "✨ Want to Know More?",
+    "upgrade_cta_description": "Get a complete analysis with 7 or 9 compatibility positions",
+    "upgrade_cta_button": "Upgrade to Premium",
+    "footer_thanks": "Thank you for using our service!",
+    "footer_automated": "This is an automated email, please do not reply."
+  },
+  "payment_receipt": {
+    "subject": "Payment Receipt",
+    "title": "Payment Receipt",
+    "header_title": "✓ Payment Successful",
+    "intro": "Thank you for your payment! Your transaction has been completed successfully.",
+    "receipt_number": "Receipt Number:",
+    "amount": "Amount:",
+    "date": "Date:",
+    "date_format": "F j, Y \\a\\t g:i A",
+    "description": "Description:",
+    "download_button": "Download Your Report (PDF)",
+    "support_contact": "If you have any questions about this payment, please contact our support team at"
+  },
+  "pdf": {
+    "labels": {
+      "composite1": "Composite Compatibility",
+      "composite2": "The attitude of partner #1 to partner #2",
+      "composite3": "The attitude of partner #2 to partner #1",
+      "composite4": "The future of the relationship"
+    },
+    "subtitles": {
+      "composite1": "Primary compatibility (partner #1 + partner #2)",
+      "composite2": "Personal growth (partner #1 + composite1)",
+      "composite3": "Personal growth (partner #2 + composite1)",
+      "composite4": "Relationship future (composite2 + composite3)"
+    },
+    "layout": {
+      "title": "🔮Numerology Compatibility Report",
+      "subtitle": "Compatibility Analysis",
+      "birth_date_1": "Birth Date 1:",
+      "birth_date_2": "Birth Date 2:",
+      "footer": "This numerological analysis is based on the best, time-tested practices of classical numerology, ensuring high accuracy in its interpretations.",
+      "slogan": "Discover Your Relationship Destiny",
+      "position": "Position"
+    },
+    "reports": {
+      "free": {
+        "title": "Free Basic Analysis",
+        "description": "This basic analysis includes the first three key positions for each of the 4 composites. For a complete analysis, consider our paid tiers.",
+        "upgrade_title": "🔒 Available in Paid Versions:",
+        "upgrade_standard": "Standard: 7 positions for each composite",
+        "upgrade_premium": "Premium: All 12 positions for each composite"
+      },
+      "standard": {
+        "title": "Standard Analysis (7 Positions)",
+        "description": "Detailed compatibility analysis across 7 key positions for each of the 4 composites.",
+        "upgrade_title": "⭐ Available in Premium:",
+        "upgrade_full": "All 12 positions of complete analysis for each composite",
+        "upgrade_extended": "Extended interpretations"
+      },
+      "premium": {
+        "title": "✨ Premium Analysis (12 Positions)",
+        "description": "Complete comprehensive compatibility analysis across all 12 positions for each of the 4 composites with detailed interpretations.",
+        "insight_label": "💎 Premium Insight:",
+        "insight_text": "This position reveals deep aspects of your compatibility, available only in the premium version."
+      }
+    },
+    "ideal_couple": {
+      "suitable": "You are a perfect numerical match; we strongly recommend continuing this partnership.",
+      "unsuitable": "Your connection is numerically unsuited; we advise not to enter this relationship.",
+      "upgrade_cta": "Get the full PRO report to discover your complete compatibility analysis."
+    },
+    "ai": {
+      "prompt": "Make a consolidated conclusion approximately half a page in length, that takes into account the various positions analyzed in the numerological report while minimizing contradictory statements. Be concise and insightful. Focus on the overall compatibility picture and provide actionable relationship advice.",
+      "conclusion_title": "Summary"
+    }
+  },
+  "form": {
+    "validation": {
+      "invalidDate": "Please select a valid date",
+      "required": "This field is required"
+    }
+  },
+  "person1": "First Person",
+  "person2": "Second Person",
+  "results": {
+    "analysis": "Numerological Analysis",
+    "backToForm": "Back to form input dates of birth",
+    "compose": {
+      "personal1": "Personal Composite First person",
+      "personal2": "Personal Composite Second person",
+      "relationship": "Relationship Future Composite",
+      "total": "Composite Compatibility"
+    },
+    "date": "Birth Date",
+    "loading": "Calculating your numerological data...",
+    "number": "Life Path Number",
+    "title": "Results of numerological analysis",
+    "transcript": "Transcription"
+  },
+  "selectDate": "Select date",
+  "submit": "Calculate",
+  "title": "Dates of birth of persons",
+  "transcriptionComposite": {
+    "position1": {
+      "1": {
+        "reversed": "Initially poor contact. The couple won't share ideas and opinions. From the very beginning, it didn't work out. There will be no mutual understanding. Everything is complicated. One is at work, the other at home.",
+        "text": "People meet on an intellectual level. They get to know each other online. The pair allows for conversation and mutual understanding. The main thing is communication."
+      },
+      "10": {
+        "reversed": "The relationship will not work out. The couple is not destined to be together. This relationship is unnecessary.",
+        "text": "Stability in the relationship. The relationship exists and is successful. People don't worry much, everything is successful. It indicates a long duration of the relationship. A karmic test. People are supposed to give to each other something. Learn to ignore minor things. It is karmic relationship. They didn’t meet just by chance. Lessons to go through."
+      },
+      "11": {
+        "reversed": "This relationship has helplessness and violence. It causes conflict. There might be teasing, pinching, sometimes more aggressive. Relationship may not exist at all, even up to physical abuse. Unconsciously, partners want to hurt each other.",
+        "text": "The relationship is important. Both partners make focus on this relationship and become a visible couple. There is always mutual attraction to each other. This draws attention. One of the partners will constantly demand from another one by asking: \"Promise me! Where were you? What were you doing?\""
+      },
+      "12": {
+        "reversed": "Lots of difficulties.",
+        "text": "Relationship is unclear, not transparent. It starts with illusions, fantasies, and secrets. Partners are rarely close to each other or constant. It can fall apart over time, but as long as it is comfortable, partners stay together. People get into this relationship, although things are not clear, they hold on. This relationship is murky and unclear."
+      },
+      "13": {
+        "reversed": "No development of the relationship. People will suffer and the relationship will end. Betrayal of each other's interests.",
+        "text": "Requires changes in this relationship or that the relationship itself needs to be changed. There may be a triangle. One partner might be married. No classic scenario, not traditional elements are involved. It could be unhappy love — one loves, the other one allows to be loved. Often, people fall apart. It indicates transformations."
+      },
+      "14": {
+        "reversed": "People do not fall apart. They can leave and then reunite. People fight for their feelings. They find them meaningful. It seems to them that they are two halves of one love.",
+        "text": "Relationship without emotions, without warmth. People live because they have children or are waiting to meet someone else."
+      },
+      "15": {
+        "reversed": "Relationship cannot be long-lasting because of serious claims, material demands. Love and abuse, deception. From the very beginning, impure and destructive relationship.",
+        "text": "Not boring. People start this relationship with high intensity. Conflicts in front of others. A noticeable sexual couple. There’s always a spark between them. Always a hot topic. They will have money, sex and energy. All this is visible outside, but at home they might sit quietly, exhausted, joking. Jealousy. Alife, dynamic relationship."
+      },
+      "16": {
+        "reversed": "Relationship is not at all emotionally engaging. The couple quickly breaks down or divorces after having a child. This relationship is meant to break stereotypes. It’s necessary to change the strict programs of partners. Property division will definitely occur.",
+        "text": "Strictly structured. Businesslike relationship, even if they’re spouses. They tend to gather people around them. People need to fit each other."
+      },
+      "17": {
+        "reversed": "People have different lives. According to their lifestyles, they are not suitable for each other. They see the world in different colors. There’s nothing to talk about.",
+        "text": "They are friends, feeling well in different areas of life, but there are not enough emotions for marriage. It’s not very good."
+      },
+      "18": {
+        "reversed": "The couple lives together, but there's reasonableness, usefulness, something rational in this relationship. One partner is in one room, the other partner in another room. Some necessity is present in the relationship.",
+        "text": "The couple always looks happy, hugging, but there is a question of how long this relationship will last. The program of the pair is: give a child to the world, the product of your warm love. The child will unite the couple."
+      },
+      "19": {
+        "reversed": "The person trusts the partner. \"Guide me, command me!\". Over time, the person loses his/her identity and becomes a shadow of the other partner: \"You can count on me!\". In young years, it's still okay, but with age, one partner will start cheating on the other, because he/she has become a shadow both practically and energetically. Where to go? Where to turn? Maybe alcoholism.",
+        "text": "Indicates that someone submits to or demands submission in the relationship. One (the older) will dominate while the other obeys. One will still say: \"I support you\". They do not feel like a partnership; there is no warmth or affection."
+      },
+      "2": {
+        "reversed": "Lack of respect, rudeness, desire to humiliate, press on the feelings and dignity of the other. To annoy.",
+        "text": "Good. Energetic attraction. Mutual understanding. The need to speak openly. People forgive each other's flaws. This adds charm to any relationship."
+      },
+      "20": {
+        "reversed": "Close relationship is almost impossible. Not a couple. Such relationship is difficult to maintain. Relatives will not always accept the second person: \"failed, not the same!\"",
+        "text": "People start living together immediately. Official registration of marriage is not as important as simply being together. Faithful to each other. It’s clear they will be together."
+      },
+      "21": {
+        "reversed": "People stay in the relationship for a long time, do not part. But the relationship is tense. There is dependence on the partner. These kind of relationships often involve people who were already married.",
+        "text": "People feel free in the relationship. This is evolving, developing relationship. Keep moving forward! No cheating, no obstacles to marriage. People calmly decide to get married."
+      },
+      "22": {
+        "reversed": "This relationship is difficult to be kept and filled with love. No one forgives anything here. Like children in anger. The relationship is impossible.",
+        "text": "Follow a free scenario. They could be friends since kindergarten, school, university, first love or reconnect after a break."
+      },
+      "3": {
+        "reversed": "People don’t like each other physically and don't become close right away. In case they have children, this couple cannot support their children financially because their financial situation isn't great. People are attracted in search of a partner, but there's disharmony in all aspects of the relationship.",
+        "text": "Pragmatic and calculating attitude. Good for business, work, sex."
+      },
+      "4": {
+        "reversed": "People will not desire an official marriage. Even if they want to register it, there will be obstacles. Divorce is inevitable, even if they live together for 30 years.",
+        "text": "People meet and immediately enter into a relationship. They build it responsibly. From the outside, it’s immediately clear that they are a couple."
+      },
+      "5": {
+        "reversed": "Not faithfulness. From the very beginning, there will be problems, arguments, nitpicking, hurt feelings, and attempts to discover some truth.",
+        "text": "People feel more of a sense of duty and obligation: \"You were my first, and I will marry you.\" They strive for honesty. Suspicion, jealousy, and searching for reasons may arise."
+      },
+      "6": {
+        "reversed": "Not a couple. Partners are easy to be taken away, because other people don’t perceive these people as a couple.",
+        "text": "This is a couple. People meet to build a relationship."
+      },
+      "7": {
+        "reversed": "People met, spent the night together and said goodbye to each other in the morning.",
+        "text": "Relationship starts quickly and develop rapidly."
+      },
+      "8": {
+        "reversed": "Always hidden pitfalls. There can be children from previous marriages, difficulties in getting married. Certain circumstances will divide people (age, social and financial status).",
+        "text": "Steady, harmonious development of the relationship. Without bright moments. Respect from others: \"What a respectful couple!\" Development of a mature relationship."
+      },
+      "9": {
+        "reversed": "People may initially be separated, meet and then go their own ways. People are not satisfied with each other. Met once in 10 years, had a chat.",
+        "text": "This relationship is not for marriage. No trust in partnership. No emotions — no relationship. People are reserved in this relationship. Relationship is interrupted due to departure of one of the partners. People get separated for an indefinite time. No close contact possible, but still there are chances to meet."
+      },
+      "title": "How the relationship begins"
+    },
+    "position10": {
+      "1": {
+        "text": "In a past life, people might have had cooperative experiences, tried to do something together. They had a single pursuit, ideas, or studied the same sciences. They could have learned together. The relationships were neither romantic nor familial. They were colleagues."
+      },
+      "10": {
+        "text": "In a past life, they passed a karmic lesson together."
+      },
+      "11": {
+        "text": "In a past life, the relationship was lively, intense, noticeable. Energetically rich, they were not indifferent to each other (with some quarreling). One partner was slightly lazier than the other."
+      },
+      "12": {
+        "text": "In past life the relationship was undefined. Classmates, they didn’t touch each other. If it was a romantic couple, they met with nothing happening and everyone was fine."
+      },
+      "13": {
+        "text": "In a past life the couple experienced changes in their relationship. There could had been illness, an accident involving someone in the pair. The couple might had been caught in typhoons, tsunamis, or terrorist attacks."
+      },
+      "14": {
+        "text": "In a past life the relationship was cool without emotions or soul."
+      },
+      "15": {
+        "text": "In a past life people were not honest with each other—marital infidelities. Various romantic sex affairs on the side. Based on moral criteria these people are incompatible. Someone exploited the other one."
+      },
+      "16": {
+        "text": "In past life partners belonged to the same large group or had a joint project, solving common collective tasks."
+      },
+      "17": {
+        "text": "In a past life there was light, good relationship, helping each other. They knew how to be close."
+      },
+      "18": {
+        "text": "A good, emotional, happy past. There was love, sincerity."
+      },
+      "19": {
+        "text": "In a past life two individuals, they were independent. They cannot be said to have been married. Possibly a socially unequal marriage, as an option."
+      },
+      "2": {
+        "text": "In a past life, people gained experience of understanding each other, and there are no common faults. \"We understand, love, accept.\""
+      },
+      "20": {
+        "text": "In a past life these people were a family, passing a karmic experience. Life was filled with various situations."
+      },
+      "21": {
+        "text": "In a past life these people were free and independent."
+      },
+      "22": {
+        "text": "In a past life these people were not acquainted."
+      },
+      "3": {
+        "text": "In a past life, people had material issues, mutual settlements. No honesty in financial matters. Not romantic relationships."
+      },
+      "4": {
+        "text": "In a past life, people were in professional relationship or marriage. They shared responsibility for the marriage, work relations."
+      },
+      "5": {
+        "text": "In a past life, people were honest with each other."
+      },
+      "6": {
+        "text": "In a past life, people were a couple/partners. They got along well. They had a relationship."
+      },
+      "7": {
+        "text": "In a past life, the relationship was successful, bright, but did not last long."
+      },
+      "8": {
+        "text": "Everything was good in the past life, but without love or hostility, not vivid."
+      },
+      "9": {
+        "text": "In past life, there was no closeness between people, they were different. They were acquainted but did not interact."
+      },
+      "title": "Past Life"
+    },
+    "position11": {
+      "1": {
+        "text": "People have learned to communicate, interact, and support each other."
+      },
+      "10": {
+        "text": "The couple has passed a karmic lesson. In this incarnation, they need to prove the viability of their relationship. Revive and make the relationship alife."
+      },
+      "11": {
+        "text": "The outcome of the relationship: the cuple broke up. \"He’s a bastard! She’s a fool!\""
+      },
+      "12": {
+        "text": "The relationship ended during a period of uncertainty. There are no development opportunities. In work relationships, at some point, the question arises: \"What can I talk to him/her about?\" Not the best scenario. Not clear. You need to ask: \"What do you want?\" Be honest and figure it out."
+      },
+      "13": {
+        "text": "The couple experienced changes in their relationship. There could had been illness, an accident involving someone in the pair. The couple might had been caught in typhoons, tsunamis, or terrorist attacks."
+      },
+      "14": {
+        "text": "At the end of the relationship, a period of emotional coldness and indifference set in. The couple damaged the relationship. They lived many years due to housing issues but have to endure emotional coldness. It’s better to end such relationships."
+      },
+      "15": {
+        "text": "People betrayed each other. Treachery and deceit in working relationships. Infidelity in marriage. Currently, there is a desire to cheat again."
+      },
+      "16": {
+        "text": "This relationship has become strong and stable. The people created a large family. Live together once more; establish a big family."
+      },
+      "17": {
+        "text": "The people had a relationship and moved into friendship, companionship, and learned how to be friends."
+      },
+      "18": {
+        "text": "In this relationship, mutual trust was developed. People engaged in good activities. Friends, going out together, having fun (movies, walks, just being together)."
+      },
+      "19": {
+        "text": "Ultimately, the people in the relationship became independent from each other. Autonomous. Eventually, everyone lives their own life. Egoistic partnership."
+      },
+      "2": {
+        "text": "The easiest lesson. They have experience of intuitive understanding of each other. They did not violate moral laws in relation to each other."
+      },
+      "20": {
+        "text": "Not immediately, but they did create a family."
+      },
+      "21": {
+        "text": "They had relationship and ultimately moved toward independent relationships through betrayal, divorce, and less often through a high level of consciousness. In reality betrayals happen just like that."
+      },
+      "22": {
+        "text": "The relationship ended with nothing. The programs were interrupted, or someone passed away. There may have been childless marriages. Now, this same experience of incompleteness and emptiness could recur."
+      },
+      "3": {
+        "text": "People exceeded their authority as official representatives. They met to understand that proper relationships are foremost."
+      },
+      "4": {
+        "text": "They were in family or work relationship, but became harsh, feelings and soulfulness disappeared. Working on mistakes."
+      },
+      "5": {
+        "text": "People remained loyal and faithful to each other in past lives. They passed tests in previous incarnations. There was a vow of fidelity. In this life they want fidelity from the partner again. Demands arise in having loyalty in this life. Like working on mistakes, they should not demand loyalty but give freedom. Jealousy in friendship."
+      },
+      "6": {
+        "text": "They came to understand the importance of relationships too late. Still, some groundwork has been laid."
+      },
+      "7": {
+        "text": "Experience of short-term relationship. Separation due to departure."
+      },
+      "8": {
+        "text": "People have balanced their past relationships, but they remain without love or hostility. Without brightness. Need to add impressions to the relationship."
+      },
+      "9": {
+        "text": "The couple broke up, distanced themselves. Lesson: you are free, don’t cling to him/her! Rationally, without tears break up."
+      },
+      "title": "Shows which experience the person has not worked through in past life"
+    },
+    "position12": {
+      "1": {
+        "text": "The mission of the couple is to learn how to communicate and trust each other—thoughts, ideas. The focus is on knowledge and experience. In the couple, it’s difficult, so they need to learn to have a shared vision and style of communication. In family—consciously learn how to talk."
+      },
+      "10": {
+        "text": "The mission of the couple is to go through life with optimism and success. There will be many different events—accept life situations without resistance or despair. Without unnecessary effort or strain, as attempts to interfere with events can be futile. These are karmic lessons."
+      },
+      "11": {
+        "text": "The mission of the couple is to actively intervene in each other's lives, give strong mutual support. Do not remain passive or hold back; encourage each other. Active actions."
+      },
+      "12": {
+        "text": "It’s difficult—a stagnant state. An experience of the relationship without development. Someone in the couple may indulge in drinking. Recovery from drug addiction. There is some secret."
+      },
+      "13": {
+        "text": "The couple will experience changes in their relationship. Since it started, it won’t continue. Everything will transform. There may be illness or an accident involving someone in the pair. Couples caught in typhoons, tsunamis, or terrorist attacks. Infidelity may occur to develop relationship dynamics. This relationship will change under external influences."
+      },
+      "14": {
+        "text": "Gaining experience through balanced, emotionally detached relationship."
+      },
+      "15": {
+        "text": "In marriages to provoke infidelity. Technical infidelity to hurt the partner."
+      },
+      "16": {
+        "text": "The mission of the couple is to build a large family. In this marriage, connect families. They will be asked to create something to work through collective experience (a school, courses, club, salon). To strengthen unity."
+      },
+      "17": {
+        "text": "The mission of the couple is to learn how to be friends. These will be two individuals with expressed egos. Have a common activity or hobby for the soul."
+      },
+      "18": {
+        "text": "It’s more difficult to gain experience. Mission of the couple is to become happy, sincere, and have children. In this relationship, be emotionally protected; trust must be present. It is not easy to achieve it. Support each other. Show attention."
+      },
+      "19": {
+        "text": "The mission of the couple is individual development. Be in a couple and both develop. Two bright personalities meet. The task is individual growth."
+      },
+      "2": {
+        "text": "The mission of the couple is to learn understanding, forgiving, caring in old age, helping each other through charitable acts."
+      },
+      "20": {
+        "text": "The mission of the couple is to create important family relationship. That’s how it must be. You need to go through certain lessons together. Recognize the importance of family."
+      },
+      "21": {
+        "text": "The mission of the couple is free development of partners. If marriage doesn’t hinder development, it can be maintained. Divorce if there is no development. One partner may lead a nomadic lifestyle. Nothing should be demanded here. Joint pursuits (business) are not recommended for the couple. You are together only for development. If growth occurs, the marriage will be preserved. Spiritual marriages."
+      },
+      "22": {
+        "text": "The mission of the couple is not to worsen karma or impose karmic knots."
+      },
+      "3": {
+        "text": "Mission of the couple is to gain practical experience, wealth, entrepreneurship. Develop moral methods in business."
+      },
+      "4": {
+        "text": "Mission of the couple is to enter into marriage. Take responsibility for this relationship. Make progress in your profession and don’t act like a fool."
+      },
+      "5": {
+        "text": "The mission of the couple is to keep loyalty. If infidelity occurs, both are responsible."
+      },
+      "6": {
+        "text": "Mission of the couple is to establish true partnership relations."
+      },
+      "7": {
+        "text": "This relationship requires success, but it is not long-lasting."
+      },
+      "8": {
+        "text": "Mission of the couple is to harmonize (balance) this relationship. Avoid arguments and quarrels. Maintain an emotionally calm tone."
+      },
+      "9": {
+        "text": "The mission of the couple is to gain experience of separation. People drift apart. There may be spiritual differences. A feeling of misunderstanding about the future of the relationship. Gain life experience through separation."
+      },
+      "title": "Mission of the couple"
+    },
+    "position2": {
+      "1": {
+        "reversed": "Poor connection. People don’t perceive themselves as a couple. Partners may live together, but each lives their own life.",
+        "text": "This relationship is about rationalism. Smart relationship based on purpose. People will always be doing something, trying different kinds of businesses."
+      },
+      "10": {
+        "reversed": "Incompatibility in personal qualities. It causes suffering. There might be a \"golden cage\".",
+        "text": "Stability in this relationship. The relationship exists, it is successful. People don't get stressed; everything is going well. Provides longevity. People need to give something to each other. Learn not to attach importance to minor issues. Karmic relationship. They met not just by chance. Lessons."
+      },
+      "11": {
+        "reversed": "There is helplessness and violence. It causes conflict. There may be teasing, poking, sometimes more severe. The relationship may be non-existent, up to physical abuse. Unconsciously, partners want to hurt each other.",
+        "text": "This relationship is meaningful. Both partners focus on this relationship. They are a notable couple and noticeable to others. Always some passion towards each other. This attracts attention. In this relationship, one partner will definitely be demanding: \"Promise me! Where were you? What did you do?\" Energy-consuming relationships: \" I want! Be close!\"."
+      },
+      "12": {
+        "reversed": "People cannot break up. They fantasized about the relationship. They have secrets from each other. They lead each other on. But they are not a couple. They keep quiet or hide secrets. There are relations outside the relationship, one of them may be married. They are incompatible. This is a heavy relationship.",
+        "text": "Unclear, confusing relationship. Started with illusions, fantasies, secrets. This relationship is rarely close and constant. It might fall apart over time, but as long as people are comfortable in illusions, they stay together (may have children, be married). People who entered into this relationship, which lack clarity, put efforts to stay together. Murky and unclear relationship."
+      },
+      "13": {
+        "reversed": "No development in the relationship. They will suffer and then the relationship will end. Betrayal of each other’s interests.",
+        "text": "Indicates that this relationship in the couple change due to external situations. Both partners undergo tests. The way the relationship has started, it won’t continue, it will be changed."
+      },
+      "14": {
+        "reversed": "People do not leave each other. They may separate and reunite. They fight for their feelings. The relationship is significant for them. They believe they are two halves.",
+        "text": "Essentially there is no family. Living on, just living. The children are grown and we keep living. No happiness for women. No sex."
+      },
+      "15": {
+        "reversed": "The relationship cannot last long because of serious complaints, material claims. Loving and beating, deceiving. From the start, the relationship is unclean, corrupt.",
+        "text": "One partner might cheat on another one but still live happily together. Immoral, alife relationship. This relationship is based on financial benefits. It is selfish relationship."
+      },
+      "16": {
+        "reversed": "The relationship is superficial, doesn’t touch the soul. It quickly destroys itself or ends after the birth of a child. This relationship is meant to break stereotypes. One needs to change hard programs. Property division will definitely happen.",
+        "text": "Strictly structured. Business-type relationship, even if the couple are spouses. The couple will gather people around them."
+      },
+      "17": {
+        "reversed": "People have different lifestyles. Their way of life does not suit each other. They see the world in different colors. There’s nothing to talk about.",
+        "text": "We are friends, we’re good in different areas of life. But there are no emotions for marriage, things are not good."
+      },
+      "18": {
+        "reversed": "The couple is living together. But this relationship is based on reason, usefulness, some rationality. In the house partners prefer to stay in different rooms. There is some necessity in the relationship.",
+        "text": "The couple always looks happy, hugs each other, but questions remain: how long will this relationship last? The program of the couple is \"give the world a child, the fruit of your warm love.\" A child unites such couple. If such couple delays with getting a baby, it will lead to problems. They are known because of their children. Good, caring parents. Task: have children. Someone from the family (mother-in-law or mother) will help in this relationship. If no children appear within 2.5-3 years, the mother-in-law/mother will take a leading role in separating the couple."
+      },
+      "19": {
+        "reversed": "Consciously, someone takes precedence in the couple. Sacrifice. Morality—duty—works here.",
+        "text": "Indicates that someone submits to or demands submission in the relationship. One (the older) will dominate while the other obeys. One will still say: \"I support you\". They do not feel like a partnership; there is no warmth or affection."
+      },
+      "2": {
+        "reversed": "People are breaking up, they totally do not understand each other. There is no happiness in such relationships.",
+        "text": "There’s understanding between people. No deep connection, but there is respect. Good for an adult couple."
+      },
+      "20": {
+        "reversed": "People will start building and establishing something. They get married because there’s nowhere else to live. Relatives may not always accept the second person: \"It didn’t work out, not the right one!\".",
+        "text": "People immediately start living together. Their wish is to be together no matter how by official marriage or just by living together. Partners perceive each other as \"We are each other’s!\". Faithful to each other. It’s clear they will be together."
+      },
+      "21": {
+        "reversed": "People stay in the relationship for a long time, they do not separate. But the relationship is strained. There is dependence on the partner. Often, such relationships involve people who have been married before.",
+        "text": "Feeling of freedom, but people find it hard to be married. \"We are so free that nothing binds us.\" People do not immediately realize they are not a couple."
+      },
+      "22": {
+        "reversed": "It’s difficult to sustain and fill in such relationship. No one forgives anything. Like angry children. Such relationship is impossible.",
+        "text": "Difficult to maintain this relationship. The relationship exists until some crisis (illness, children grow up, immigration)."
+      },
+      "3": {
+        "reversed": "The couple is incompatible physically. It’s difficult for people to achieve well-being.",
+        "text": "The couple is focused on earning money together."
+      },
+      "4": {
+        "reversed": "People do not want to be a family. They do not take responsibility.",
+        "text": "Mandatory formal registration of marriage."
+      },
+      "5": {
+        "reversed": "The couple will break up. Cheating and betrayal are possible. Such relationship combinations are unlikely. There is no sincerity, only resentment. People break up due to negative experiences. This relationship is meant to teach lessons of honesty.",
+        "text": "These people are faithful, loyal. Unfaithfulness is unlikely."
+      },
+      "6": {
+        "reversed": "Not a couple. A third person can break up such relationship by taking away one of the partners.",
+        "text": "Good couple."
+      },
+      "7": {
+        "reversed": "The couple will split up and divorce.",
+        "text": "They will be together for working relationships. Good for a friendship. Adds success to working relationships. Dynamics."
+      },
+      "8": {
+        "reversed": "There are always hidden issues. Marital portrait: children from previous marriages, alimony, difficulty formalizing official relationships. Certain circumstances will separate people (age, alimony, social and material status).",
+        "text": "Steady, harmonious development of the relationship. Without bright moments. Respect from others: \"What a nice couple!\". Developing relationship as mature couple."
+      },
+      "9": {
+        "reversed": "There is no trust; people do not learn from their experiences. They keep stumbling over the same issues but constantly meet to work through their mistakes.",
+        "text": "People more often break up completely. More disappointments. People live their own lives. They seem like a couple, but each is on their own. The couple cannot achieve goals and tasks. Each on their own wave. Two lonely people."
+      },
+      "title": "Explains essence of the relationship"
+    },
+    "position3": {
+      "1": {
+        "reversed": "People will shut down, stop communicating and won’t want to do anything to change or view conflict differently. It’s just necessary to learn how to talk with each other. Reconstruction of the relationship is possible.",
+        "text": "Indicates that the relationship and communication style between partners will improve thanks to new information. For the relationship to develop well, the couple needs to engage in online business, walk together, practice yoga, do gymnastics, and increase the level of communication."
+      },
+      "10": {
+        "reversed": "It’s a complicated relationship. Something is being taken from the couple. Do not wait; act instead. Talk. Partners are facing some difficulties that this couple can resolve.",
+        "text": "Good. Nothing needs to be done. Just wait out the karmic test. Some event occurs that is an exam."
+      },
+      "11": {
+        "reversed": "People’s activity slows down. Laziness, apathy. No activity. To work through this—lead an active lifestyle. External events will occur. Join processes and learn to overcome obstacles. Be consciously active.",
+        "text": "The relationship is active and intense. Partners are demanding and have complaints. Life is complicated, requiring problem-solving and mutual compatibility. The difficulty: laziness of one partner can spoil everything. No room for laziness!"
+      },
+      "12": {
+        "reversed": "Divorce! The uncertainty is too great to overcome. There’s no motivation to restore the relationship or an inability to resolve the uncertainty.",
+        "text": "Period of uncertainty. It seems like things are developing but suddenly a secret or behind-the-scenes event appears. Partners are not sure whether they need each other anymore. The relationship is put on hold and slowly fades away. It’s necessary to talk and clarify the relationship."
+      },
+      "13": {
+        "reversed": "Unfavorable changes in the relationship. It’s impossible to save the relationship, possibly leading to breakup due to accidents, thefts, which will affect the relationship. Work through: internal transformation. Take the partner and send him/her to an ashram for a few years. Then the relationship may improve.",
+        "text": "The relationship changes due to external circumstances. Feelings will shift. One partner might get sick. These changes should be accepted."
+      },
+      "14": {
+        "reversed": "People can’t understand what kind of relationship they have. Either the relationship exists or it doesn’t exist. From time to time the couple tries to build relationship cyclically. It is difficult to make it warm. Getting close for a little bit and then separating again.",
+        "text": "Moving to a cooler, less intimate relationship. Something is being taken away. Advice: nothing can be done—one must take care of someone else."
+      },
+      "15": {
+        "reversed": "Divorce! Living in such relationship is difficult. Endless grievances.",
+        "text": "Often, a triangle appears. The couple will go through wrong actions, involving money issues, scandals or discussions about finances. Cheating might occur. Advice: build the relationship based on honesty."
+      },
+      "16": {
+        "reversed": "Causes relationship destruction through external events. Natural disasters, accidents. Enter such relationship carefully.",
+        "text": "A good period of active social life. Formal marriage is essential. Changes will happen: one person might advance in the career, the other obey. This relationship becomes business-like with clear responsibilities. The couple is always among people, visible to others, and clannish. Personal interests must be balanced with societal ones. The couple is active and busy."
+      },
+      "17": {
+        "reversed": "No common interests. A vacuum in the relationship. Often destroyed under the influence of friends. Everyone has own interests. Difficult to restore—no feelings, no emotions or common ground.",
+        "text": "Marriage contains friendship but lacks brightness and warmth. There is something common and the partners might be connected through shared interests or projects. Learning to be friends in such relationship is important (that’s why the couple met)."
+      },
+      "18": {
+        "reversed": "Impossible to have children or problems with children or the birth of a child will bring unfavorable changes. Emotional outbursts: \"You don’t love me!\" The couple might drink too much alcohol together.",
+        "text": "Birth of a child, a late child. Warm, loving relationship develop. People connect emotionally. If the couple is mature, children introduced them to each other."
+      },
+      "19": {
+        "reversed": "Consciously, someone takes precedence in the couple. Sacrifice. Morality—duty—works here.",
+        "text": "Indicates that someone submits to or demands submission in the relationship. One (the older) will dominate while the other obeys. One will still say: \"I support you\". They do not feel like a partnership; there is no warmth or affection."
+      },
+      "2": {
+        "reversed": "Lack of understanding, ruthlessness toward each other. Harsh. Cruelty.",
+        "text": "Mutual devotion, forgiving each other's faults, with the woman taking the leading role. The people have accepting this relationship. To clarify things in the relationship, they should try energy practices and start talking more openly. Getting pets as a common topic is recommended."
+      },
+      "20": {
+        "reversed": "100%% divorce, don’t enter such relationship. Not a real couple. Relatives or an accident might interfere. People meet in a circle.",
+        "text": "Marriage, not necessarily official marriage, can be leaving together. People meet for serious life challenges—immigration, family issues, legal processes, inheritance. How these issues are resolved will determine future generations’ lives. Many trials: immigration, working together on large construction projects or factories."
+      },
+      "21": {
+        "reversed": "No future, nothing in common. No values in the relationship. No development, and there’s no way to fall apart. Deadlock situation—no place to live, small children. Advice: completely break all stereotypes. Impossible to leave the relationship; everything will worsen, leading to severe illnesses as a consequence.",
+        "text": "People stop feeling each other. A new world emerges. This indicates potential divorce. They let each other go peacefully. There may be jealousy and complaints. There needs to be an evolution, a development of the spiritual and personal aspects of each partner. The main thing is the opportunity for growth."
+      },
+      "22": {
+        "reversed": "External circumstances might destroy this relationship. Like thunder! It happened unexpectedly. Hard to change anything. Advice: either you both change or you exit the relationship.",
+        "text": "People lose interest in each other; the relationship ceases to be a relationship. Changes in mentality, such as having children, immigration, changing environments, or adoption, will influence this shift."
+      },
+      "3": {
+        "reversed": "Material aspects in the couple are worsening. Over time, infertility may occur, even if there’s already a child. They may have no opportunity to have more children. Artificial insemination is needed—try to conceive. Focus on the body—fix all the problems there, get it in order, resolve hereditary issues.",
+        "text": "Emphasizes material matters. People live well and improve their intimate relationship. If misunderstandings occur, they should go shopping together. Their children are not fully raised because the parents were busy earning money."
+      },
+      "4": {
+        "reversed": "Marriages often break down.",
+        "text": "Mandatory formal marriage. The focus here is on a contract between partners. They sign an agreement but don't necessarily register it officially. There is little emotion. One partner will get a good job, advancing the career, while the other remains on the sidelines. Over time, the relationship in the couple will be soulless, like at work. The couple will go into society, but so that everything is fair (contract)."
+      },
+      "5": {
+        "reversed": "Cheating, grievances, betrayals. Both partners might be unfaithful. They go through scandals, confrontations, and again unloyalty to boost self-esteem. Consequences can include sexually transmitted diseases. It’s very difficult to fix the situation. Help is unlikely. The couple will argue all the time.",
+        "text": "The theme of fidelity. They will go through infidelity. There may be triangles, multiple participants and grievances. Advice: examine the reason for infidelity and experience loyalty themselves."
+      },
+      "6": {
+        "reversed": "On the edge of divorce. People find it hard to do anything together. No partner support or mutual understanding. Getting domestic animals would help a bit. Each partner will fulfill own responsibilities.",
+        "text": "People start interacting more closely physically. The partnership will involve something new (business, home, summer house). They should spend more time together and be like twins—never leave each other alone."
+      },
+      "7": {
+        "reversed": "Indicates a bad break in the usual lifestyle. Circumstances come into people's lives: forced moving to a different place, or a child gets musculoskeletal disease. It does not indicate happy relationship.",
+        "text": "A favorable separation is possible. Someone might disappear, get lost, or even be out of contact. There could be resort romances or acquaintances in a train, leading to divorce. Advice: if you want to maintain the relationship, learn how to build it properly."
+      },
+      "8": {
+        "reversed": "Many worries—so many that it’s unfair. Learn to distribute responsibilities. Write down who is responsible for what, clearly and fairly. Everything should be honest. In case of a divorce, it’s also about dividing property.",
+        "text": "Very calm relationship. No passion, no emotional lifts. If both partners are calm, everything will be fine. It’s necessary for something to happen—hobbies, a change of activity, skiing."
+      },
+      "9": {
+        "reversed": "To separate to reunite. People have minimal contact, someone often travels for work or abroad. No divorce. Advice: there should be topics to talk about, common interests.",
+        "text": "The relationship is fading. Each person is withdrawing. Such relationship is difficult to heal. Advice: break up for re-evaluation or move apart. Divorce may seem like a remedy. There’s a chance to reconnect after separation. Wisdom lies in waiting out this period without resentment. The couple doesn’t interfere with each other: one partner is in the countryside, another partner is in the city."
+      },
+      "title": "Shows the property and quality of relationship"
+    },
+    "position4": {
+      "1": {
+        "reversed": "There is no agreement during discussions; people find it difficult to come to a consensus. Good for joint actions. The process will involve disputes.",
+        "text": "The relationship is not emotional; people like to talk, but there is no passion. The relationship isn't romantic. Sex is moderate. Indicates friendly relations."
+      },
+      "10": {
+        "reversed": "Not everything works out. The relationship fails. People live and realize that this relationship doesn’t work out. They live in pain and then separate.",
+        "text": "Natural relationship, it flows by itself. Desirable. Thoughtless optimism. No complications in the relationship."
+      },
+      "11": {
+        "reversed": "Passive relationship with no drive or emotions, no spark, monotonous relationship.",
+        "text": "Such relationship includes obligations to each other, but the couple perceives these as a strong feeling. Sexual attraction. Usually, one partner’s attraction is stronger. May include fights aimed at asserting dominance, strength, or insisting on their point. Not peaceful; the couple argues. Intense, not easy relationship."
+      },
+      "12": {
+        "reversed": "Incompatibility. No honesty at a deep level. Complete misunderstanding. One partner acts dishonestly. The couple breaks up. The relationship is unpleasant. One of the partners may be drug addicts or manipulators.",
+        "text": "Neutral. Brings romance, sentimentality, compliments. But people don’t understand the essence (why) of this relationship. Feelings are unexpressed. There might be deception (someone hiding something). Possibly dishonesty, lack of trust. People will reveal themselves when dividing property."
+      },
+      "13": {
+        "reversed": "The couple does not continue the relationship and realizes that the relationship is impossible (one is married, the other one refuses to pursue it).",
+        "text": "Unhealthy relationship, marital infidelity, violation of moral rules. A tragic Romeo and Juliet type of relationship. Built on mutual \"self-interest.\" The couple needs to change something about each other."
+      },
+      "14": {
+        "reversed": "People have complicated and contradictory relationship. It’s hard to start the relationship and then hard to say goodbye to each other due to possible debts, loans, small children. The couple does all sorts of things—people leave each other, come back and at the end live together because there is nowhere to go.",
+        "text": "Shows restraint and coldness, no closeness or trust. People come together after ending previous relationships or one is older. They hide something from each other."
+      },
+      "15": {
+        "reversed": "There is sexual attraction, but one wants it, the other does not. Jealousy, mistrust, desire to expose the truth. The relationship is like a theater—endless drama, but at the end the couple may stay together.",
+        "text": "Concerns about sex. This relationship is based on sex and business. Driven by the desire for a better life, supporting each other in that pursuit. Passionate, risky relationship— the couple takes big risks. No confidence: \"I’ll stay in the relationship because I need to.\" No openness. Jealousy and betrayals possible. No relaxing."
+      },
+      "16": {
+        "reversed": "The relationship cannot exist.",
+        "text": "It is good for strengthening the relationship to get married. The couple desires it. Creative couple supporting each other. Need to focus more outwardly."
+      },
+      "17": {
+        "reversed": "Partners are not friends of each other because they are not interested in each other's business. Each person has his own life. There is coldness in the relationship. If responsibilities are divided at home, such couple can live together.",
+        "text": "Friendship without emotions or admiration. Friendly, business relationship."
+      },
+      "18": {
+        "reversed": "Excessive, unhealthy emotionality, grumpiness, hysterics. Constant demands: \"Prove me that you love me\". People are emotionally unsatisfied in this relationship. Might not want children or unable to have them for physiological reasons.",
+        "text": "Feeling of happiness, flight, and spirituality. Continuous romantic relationships. They meet and want to have children. They are happy together, cooking, etc."
+      },
+      "19": {
+        "reversed": "Everything is complicated. Partners will argue over who is more important in the couple. One will build a career. Partners in such couples lose their individuality. The couple will break up.",
+        "text": "Sign of egoism in relation to the other. Not a couple. No mutual agreement. The relationship won’t last or one partner will \"submit\" to the other, and both will understand it."
+      },
+      "2": {
+        "reversed": "Lack of understanding and confrontation, but it’s not fatal. There will be constant complaints: \"Why did he do this and not that?\" But couple will continue living together.",
+        "text": "People understand each other, there is intuitive attraction. The couple won’t blame each other. They can forgive and not notice each other's shortcomings. The couple will have children to raise."
+      },
+      "20": {
+        "reversed": "There is love, but no desire to create a family. No feeling of a family.",
+        "text": "Feeling of importance, karmic meeting. Partners give each other money, provide support, help each other."
+      },
+      "21": {
+        "reversed": "It is very difficult for the couple to break up. People keep returning to the relationship. Unspiritual, joyless relationship.",
+        "text": "Seen as free and independent. Someone might be married, or vacation romance. Provides experience of short but meaningful relationship. The relationship can last if the partner doesn’t insist on marriage."
+      },
+      "22": {
+        "reversed": "There are unresolved issues. The relationship is forced, but there are complaints against each other. It’s difficult to resolve anything.",
+        "text": "Difficult to achieve harmony. There is closeness, but people don’t understand why they are together. Relationship is based on an accident or pregnancy. What keeps them together? Nothing in common."
+      },
+      "3": {
+        "reversed": "People are physically different — height, age, health. They lack attraction. Sex is disharmonious. Conflicts in the relationship, infertility. They will pursue financial benefits, but everything will go painfully slow. Very difficult.",
+        "text": "People base their relationship on physical closeness, creativity, business, or projects. The couple will always be creative. They enjoy creating material goods and will inspire each other. They will be interested in money, loans, collateral. Encourage each other in material matters. Physically pleasant together. Good sex, they are drawn to each other. In old age, there is body contact. Their children are healthy and strong. They have money and desires."
+      },
+      "4": {
+        "reversed": "The couple will not marry. Either there will be delays or never. In later life, it indicates a difficulty and a breakup.",
+        "text": "Gives a sense of responsibility for each other. People meet and see in each other family."
+      },
+      "5": {
+        "reversed": "No mutual agreement, different mentalities. It’s difficult for the couple. Very frequent divorces.",
+        "text": "Loyalty, sincerity, honesty. People do not argue. It improves decision-making; the couple will consult each other."
+      },
+      "6": {
+        "reversed": "The couple does not support each other, there is no cohesion. Conflicts arise in various spheres of life.",
+        "text": "Good! We are a couple! A karmic feeling. We are halves of a whole, capable of manifesting in all areas of life."
+      },
+      "7": {
+        "reversed": "The relationship does not work out. It is unsuccessful. When traveling, the couple returns separately. If partners are in the same company, they do not see each other. No real relationship.",
+        "text": "Cool, easy, quick. Everything falls into place immediately. Mostly in trips where there’s no need to think about work. Mainly romantic relationship. There’s a chance they will stop or end without routine. Someone traveling for work— the further, the better. In order to have long lasting relationship its recommended to have a child."
+      },
+      "8": {
+        "reversed": "No reciprocity or harmony.",
+        "text": "The relationship looks even and calm. We just get along, but the relationship doesn’t develop. No romantic feelings. No relationship at all, not perceived as a couple. Just friends."
+      },
+      "9": {
+        "reversed": "People may neglect or ignore each other. Couple feels uncomfortable together. Want to break up but cannot (due to common property, children). There is no respect in the relationship.",
+        "text": "Bad. People are insincere, trust is absent, no emotion or emotional closeness. There’s always distance and disconnection. If they live together, each has their own plans. No sincerity. Everyone lives in their own world."
+      },
+      "title": "The moment of meeting and how partners relate to this meeting, their internal attitude towards each other."
+    },
+    "position5": {
+      "1": {
+        "reversed": "People will close off, stop communicating and won’t want to do anything to change or change their view on conflict. It’s just necessary to learn how to talk to each other. Reconstruction of the relationship is possible.",
+        "text": "Indicates that the relationship and communication style between partners will improve thanks to new information. For the relationship to develop well, the couple needs to engage in online business, walk together, practice yoga, do gymnastics and increase the level of communication."
+      },
+      "10": {
+        "reversed": "It’s complicated. Something is taken away from the couple. Do not wait to act. Talk. There are ancestral conflicts that this couple might resolve.",
+        "text": "Good. Nothing needs to be done. Just wait out for the karmic test. Some event occurs that becomes a test."
+      },
+      "11": {
+        "reversed": "People’s activity slows down. Laziness, apathy. No activity. To work through it—lead an active lifestyle. External events will occur. Engage in processes and learn to overcome obstacles. Be consciously active.",
+        "text": "The relationship is active and intense. Partners are demanding and have complaints. Life is complicated, requiring resolving issues, meeting each other's expectations. They do not let each other off the hook: \"I go to work, and you go to work!\" The difficulty: laziness of one of the partners can spoil everything. Absolutely no laziness and everything will be good."
+      },
+      "12": {
+        "reversed": "Divorce! An uncertainty that is difficult to overcome. No motivation to restore the relationship or an inability to resolve the uncertainty.",
+        "text": "Period of uncertainty. It seems to develop, but suddenly a secret or behind-the-scenes events appear. The couple is in a state of: \"Do we need each other?\" The relationship slows down and fades. Conversations are needed to clarify things."
+      },
+      "13": {
+        "reversed": "Unfavorable changes in the relationship. It’s impossible to save the relationship; breakups caused by accidents, thefts, which will impact the relationship. Work on: inner transformation. Take the partner and send him/her to an ashram for several years. Then the relationship may improve.",
+        "text": "The relationship changes due to external circumstances. Feelings will change. One of the partners may become ill. These changes must be simply accepted."
+      },
+      "14": {
+        "reversed": "People may not understand what kind of relationship they have whether this relationship exists or doesn’t exist. They try to establish a relationship periodically (cyclically). It is difficult to make this relationship warm. If they get close, they then separate again.",
+        "text": "Transition to more cold relationship. Something is taken away. For young couples it means divorce because young people need sex and not cold relationship. There is nothing what can be done."
+      },
+      "15": {
+        "reversed": "Divorce! Living in such relationship is difficult. Endless grievances.",
+        "text": "Often a love triangle. The couple will go through wrongful actions—money issues, scandals, unloyalty, division of assets."
+      },
+      "16": {
+        "reversed": "Causes relationship destruction through external influences—natural disasters, accidents. Enter such relationship cautiously.",
+        "text": "A good period of active social life. Official marriage is essential. Changes will happen: one partner can get a promotion, while the other complies. The relationship becomes businesslike with clear responsibilities. The couple is always among people, visible to others. Their personal interests should be balanced with social ones."
+      },
+      "17": {
+        "reversed": "No common interests. A vacuum in the relationship. Often relationship ends due to friends’ influence. Everyone has their own interests. Difficult to restore—no feelings, no emotions, no common ground.",
+        "text": "Marriage includes friendship but lacks brightness and warmth. There is something in common. The couple can be in a relationship because of shared interests or common projects. Learning to be friends in such relationship is important (that’s why these people met)."
+      },
+      "18": {
+        "reversed": "No possibility of having children, or problems with children, or the birth of a child will bring unfavorable changes. Emotional outbursts: \"You don’t love me!\" They might consume too much alcohol together.",
+        "text": "This is a good relationship. Birth of a child, a late baby. Warm, loving relationship. People connect at a soul level. If the couple is mature, their children introduced them."
+      },
+      "19": {
+        "reversed": "Someone consciously concedes the lead in the relationship. Sacrifice. Here, morality is the duty.",
+        "text": "Indicates that someone submits to or demands submission from the other. One (the older) will reign and the other will obey. Both are in society. One will still say, \"I support you!\" People don’t feel themselves like a couple; there’s no warmth."
+      },
+      "2": {
+        "reversed": "Lack of understanding, ruthlessness and cruelty towards each other.",
+        "text": "Focused more on spiritual development. The couple is devoted and loyal to each other, forgive each other's weaknesses with the woman taking the leading role. The couple should explore esoteric practices and have topics to talk about. Getting pets as a shared theme is recommended."
+      },
+      "20": {
+        "reversed": "100%% divorce. Do not enter such relationship. Not a real couple. Relatives, accidents, or external circumstances will interfere. People meet through circles.",
+        "text": "Marriage, but not necessarily legally registered. People meet for serious life challenges—immigration, family issues, legal proceedings, inheritance. How they resolve these issues influences future generations. Many trials: migration, working together on large projects or factories."
+      },
+      "21": {
+        "reversed": "No future, nothing in common. No values in the relationship. No development and breaking up is impossible. Deadlock—no place to live, small children. Advice: completely break all stereotypes, go Tibet or other Ashram places. If you don’t find possibility to leave this relationship, everything will worsen, leading to serious illnesses as a consequence.",
+        "text": "The arrival of freedom in the relationship. People stop feeling each other. A new world appears. They let each other go peacefully. Evolution, spiritual and personal development are necessary."
+      },
+      "22": {
+        "reversed": "External circumstances can destroy this relationship. Like lightning! It happened unexpectedly. Hard to change anything. Advice: either you change yourself or leave the relationship.",
+        "text": "People lose interest in each other. Relationship stops to be a relationship. The following events will bring back the couple such as getting children together, migration, changing environments."
+      },
+      "3": {
+        "reversed": "The material side of the relationship is worsening. Over time, infertility may occur—even if the couple already has one child. They may have no opportunity to have more children. Artificial insemination is indicated—try to conceive. Focus on the body—get it in order, resolve all health related issues.",
+        "text": "The couple concentrates on earning money and enhancing their well being. People live comfortably all the time improving their intimate relationship."
+      },
+      "4": {
+        "reversed": "Marriage will fall apart.",
+        "text": "An official marriage is mandatory. The emphasis is on a contract between partners. They sign an agreement but do not necessarily register it officially. Little emotional connection. One partner gets a good job, advancing his/her career, while the other stays in the background. Over the time, the relationship may become soulless, like at a workplace."
+      },
+      "5": {
+        "reversed": "Unloyalty, grievances, betrayals. Both might cheat. They go through scandals, confrontations, and again unloyalty to boost self-esteem. Possible consequences include sexually transmitted diseases. It’s very difficult to fix the situation. Help is unlikely. Very unlikely. Even if someone persuades the couple to stay together, they will still argue.",
+        "text": "The theme of unloyalty. One partner might cheat on the other. There can be love triangles or multiple partners. Resentments may occur. Advice: understand the reason for unloyalty and experience loyalty yourself."
+      },
+      "6": {
+        "reversed": "On the edge of divorce. People find it hard to do anything together. No support or mutual understanding. If the couple is mature, they should get domestic animals, or have their own child. Everyone will fulfill their responsibilities.",
+        "text": "This is good. People start interacting more physically. The partnership involves something new (business, house, summer cottage). Spend more time together. Always be together and not leave the partner alone, like twins."
+      },
+      "7": {
+        "reversed": "Indicates a break in the usual way of life. It does not mean happy relationship.",
+        "text": "A favorable separation is possible. Someone may disappear, go missing or even be without contact. Resort romances, acquaintances on trains. Leading eventually to divorce. Advice: if you want to maintain the relationship—learn how to build it properly."
+      },
+      "8": {
+        "reversed": "Many worries—so many that it’s hardly fair. Learn to distribute responsibilities. Write down who does what, clearly and fairly. Everything should be honest. Also, separate the grown children. In case of divorce—also division of assets.",
+        "text": "Very calm. No passion, no emotional uplift. If both partners are calm, everything will be fine. Something should happen all the time— common hobbies, a change of activity."
+      },
+      "9": {
+        "reversed": "Get separated in order to reunite. People have minimal contact, someone often travels on business or abroad. No divorce. Advice: have topics to discuss, common interests. You need to work on developing common topics of interest.",
+        "text": "The relationship fades. Each partner keeps a distance. Such relationship is difficult to heal. Advice: break apart to reevaluate and then move apart. Divorce as a medicine. There’s a chance to reconnect after divorce. Wisdom is in waiting out this period without resentment. Such couple shouldn’t interfere with each other: one partner is in the countryside, another partner is in the city."
+      },
+      "title": "Shows the feature and quality of the relationship"
+    },
+    "position6": {
+      "1": {
+        "reversed": "People do not know how to negotiate; they hide secrets from each other, lack sincerity. Irrational relationship with no future.",
+        "text": "People met during studies, easily started a conversation. The couple understood each other. People know how to negotiate, listen to each other."
+      },
+      "10": {
+        "reversed": "Unfavorable karmic debt. People are not meant for each other. They are incompatible. They understand they are not a couple but live together. An indicator of marriage abroad in a \"golden cage.\" Suffer, but where can they go.",
+        "text": "The couple doesn’t think about the relationship. They perceive each other positively, joke around. They may go through trials, and it won’t be easy. The feeling is that they’ve known each other all their lives. Good times will follow which will be replaced by trials, and then good times again. It’s impossible to change this. The couple must learn to accept these life circumstances. A positive indicator for the couple: optimism, overcoming difficulties."
+      },
+      "11": {
+        "reversed": "People are struggling. Living together is difficult. They met in a difficult situation. Aggression may appear. Relationship often ends.",
+        "text": "The relationship may seem weak or not very strong. There could be aggression. One must take control of the situation. It’s possible to destroy the partner. Very good for joint business, motivating each other, giving each other strength, preventing mutual suffering. It’s beneficial to work through therapy, cooperate in business or projects. Good profits can be made."
+      },
+      "12": {
+        "reversed": "The relationship lacks continuation. People don’t understand why they got together (married). No mutual emotional understanding. Nothing can be changed — this is the worst. It’s restrained by a shared home, children, and no possibility to break apart. People can agree but suffer in marriage. If the couple isn’t married yet, they might separate. It’s best to leave such relationships early. They bring no happiness.",
+        "text": "People have fallen into an illusion. From the outside, the relationship seems incomprehensible; they can’t understand their own relationship either, as if behind a veil (often occurs when meeting in altered states). When the veil drops, they ask: \"Who are you?\" They don’t see each other’s flaws; outside they hear nothing until they lift the veil themselves. It’s an odd couple; they don’t understand what binds them. They should arrange for one of the partners to move away to let the veil lift. It’s hard for them to get separated."
+      },
+      "13": {
+        "reversed": "Forecast: 99%% that this couple will say goodbye to each other. Keeping the relationship is difficult.",
+        "text": "Changes from the very beginning. Meeting circumstances may be unusual: visiting a hospital, at a funeral. They come together in moments of drive, which is fleeting. One partner might be married. There could be unhappy love: one loves, the other does not. Always some drama. If the relationship continues, it leads to public unloyalty, even with children born outside of marriage. Forecast: the couple will break up eventually."
+      },
+      "14": {
+        "reversed": "People hold the relationship together tightly and get stuck on each other. No moderation (excessiveness) in the relationship. \"We are just the two of us; nobody else is needed!\" The couple won’t share their issues with others. They are together, with no plans to separate. They might separate for some time but then reunite.",
+        "text": "Cold, reserved, and prejudiced relationship. People don’t lie to each other but aren’t honest either; there’s no warmth. They are just usual, logical arrangements. The couple figured out how to live together realistically. People don’t want to break up much. Unloyalty might happen by default; no one gets upset."
+      },
+      "15": {
+        "reversed": "Dishonesty, deception, scandals, accusations, mechanical sex without feelings.",
+        "text": "Good sexual connection, but it also provokes jealousy. Very lively. If it’s among friends, it leads to scandals and infidelities. Jealousy and suspicion. Partners provoke each other. But in any case, entering such relationship is risky—it will encounter different life situations."
+      },
+      "16": {
+        "reversed": "The relationship will be destroyed. External circumstances or other people may influence. Divorce might happen.",
+        "text": "People have a chance to build a large family. They might adopt children. The family is collective, large. These people feel comfortable when surrounded by many others."
+      },
+      "17": {
+        "reversed": "No friendship, people see life differently. They need to do things separately. They must have their own responsibilities. They live together, but suddenly the question arises: \"What are we doing together?!\" There’s nothing to say to each other.",
+        "text": "Good for friendship. People are always together; relationship is casual and easygoing. Few emotions; everything is friendly. The couple experience emotions and feelings in the circle of friends, but in private, it becomes cool."
+      },
+      "18": {
+        "reversed": "Mistrust, conflicts, emotions. People find it hard to figure out what they want. Everything is capricious and conflicted. People might separate but can easily come back together.",
+        "text": "The couple falls in love quickly."
+      },
+      "19": {
+        "reversed": "Very good. People can submit to each other and form a couple. They push each other's development and interact with each other everywhere.",
+        "text": "An obstacle to continuing the relationship. At the very first date, one will show himself/herself in all glory. People will rest separately, each trying to show the other how great they are. They demonstrate themselves as a couple. Or one of the partners dedicates himself fully to the other one. The forecast is not very favorable."
+      },
+      "2": {
+        "reversed": "Not a couple. People do not acknowledge each other. There will always be complaints and nitpicking. No ability to accept or forgive. No understanding and no desire to understand or concede. People will say goodbye to each other at the early stages.",
+        "text": "At the first meeting, people instinctively understood each other. They share many common interests. Their thoughts coincide. They can understand each other without words. It feels as if they’ve known each other forever. They will rarely quarrel. The forecast for the relationship is excellent."
+      },
+      "20": {
+        "reversed": "People cannot marry. If they do so, it’s against their will. But in reality, they aren’t a couple. Long-term relationship is impossible because of different mentalities, citizenship or religion.",
+        "text": "It's not for nothing that people met. There is a shared future, even if they do not get married. They will communicate as families—if not officially married. These people made a long way searching for each other. They will always be in relationship. There is a need to create a family, to live together, even if they need to divorce from previous marriages it is highly recommend, because such couple is meant to be together."
+      },
+      "21": {
+        "reversed": "People cannot live without each other. They see their lives as intertwined. They always want to reconnect. They might break up but then reunite again. Unloyalty may occur, but it’s forgiven. There is a chance for building strong relationship.",
+        "text": "There will be several cheating cases, but these betrayals lead to development of one of the partners. People are connected over an interesting activity that promoted development. Marriage is not indicated here and is not recommended because it would be detrimental to the partners."
+      },
+      "22": {
+        "reversed": "The relationship might be good but not serious. People live lightly, with humor and jokes. From the outside, the couple seems not very serious. Others might also try to get involved in their relationship. They might have lovers. They feel good in the relationship, but it’s not obvious to others. They go with the flow, trying different options, but always returning to where life is easier.",
+        "text": "People met with different life experiences. It’s strange how they could be together. There is no emotion or closeness. Children are the foundation of the family. There is no love because there is no warmth. Partners seek support from others."
+      },
+      "3": {
+        "reversed": "People do not like physical appearance of each other. There is nothing to connect from the beginning because people don’t like smell and appearance of each other. They lack physical attraction. Sexually disharmonious. Conflicts in the relationship, infertility. They meet within the family closure program.",
+        "text": "Physical attraction, body connection. Good sex with interesting sensations. They like each other’s appearance (haircuts, figure). Their looks are compatible. The couple can have several children."
+      },
+      "4": {
+        "reversed": "There is no marriage. People will find it difficult to tie themselves with the relationship. Their relationship will be through work, studies or collective groups.",
+        "text": "People marry early and very quickly. They take feelings seriously. It’s good to have joint activities—family, business, prosperity. They met at work."
+      },
+      "5": {
+        "reversed": "People have different moral views. They will argue about sports, religion. Reaching agreement is difficult.",
+        "text": "People educate each other. The relationship is marked by honesty and sincerity. They live honestly until the last day. They are shown to have a wedding. They will share religious and ethical views."
+      },
+      "6": {
+        "reversed": "People find it hard to do anything together. They might coexist, but each must pursue their own interests.",
+        "text": "People immediately feel like a couple, they cling to each other. They can help each other and work together."
+      },
+      "7": {
+        "reversed": "Unlikely that the relationship will develop. They meet, spend the night, and then separate.",
+        "text": "The relationship starts quickly, but this indicates it won’t be long-lasting. Everything will be beautiful, but short-lived, ending peacefully."
+      },
+      "8": {
+        "reversed": "External obstacles (parents, work). People will endure this calmly. It’s not meant to be. It wont work out.",
+        "text": "They relate to each other calmly, without rose-colored glasses. Mature, sensible relationship with open eyes. Such couple can build measured, stable relationship. The couple has household compatibility and can calmly agree."
+      },
+      "9": {
+        "reversed": "It might indicate that people met, then lost contact and then met again as if nothing happened. It allows for reuniting as if those years apart never occurred. Full happiness is unlikely.",
+        "text": "Not always sincere, they are self-centered. People play the game \"I don’t believe!\". They hide things, don’t communicate openly. There’s an age difference. They may have marriage experience (which is why they’ve learned not to be fully open). If the relationship develops, the couple will renounce something, isolate themselves, and detach from others (not going to the cinema, refusing friends). Essentially, they are not a true couple; there’s no sincerity. Each entered the relationship with something they didn’t reveal. Alternatively: people came together to experience separation (army, studies)."
+      },
+      "title": "Moment of meeting"
+    },
+    "position7": {
+      "1": {
+        "text": "The task is to learn how to establish contact, negotiate, and interact. Such couples come together who do not know how to communicate or have conversations. The goal is to become a synchronized pair."
+      },
+      "10": {
+        "text": "The task of the couple is to pass karmic experience. People are tested from above. "
+      },
+      "11": {
+        "text": "It requires effort to strengthen the relationship, so that partners do not doubt each other. Make an effort to be heard. Achieve prosperity, develop joint activities."
+      },
+      "12": {
+        "text": "An uncertain situation in the relationship. A complete revision of life ideas (voluntary). Experience without arguments about who is right or guilty."
+      },
+      "13": {
+        "text": "The couple needs to change. Shift their view on partnership. This relationship should be adaptable. Go through a divorce or live with a divorce."
+      },
+      "14": {
+        "text": "An expected forecast of cooling (or ending) of the relationship due to emigration or departure. People in the couple won’t be able to leave together. One of them will feel uncomfortable abroad. Someone has a distinctly different quality from the other."
+      },
+      "15": {
+        "text": "Often couples go through unloyalty. Engage in business and then infidelity is not really infidelity. Plus, the focus is more on money."
+      },
+      "16": {
+        "text": "The task is to build a family as an individual cell of society, as a small group. Have children, build relationship with all generations in the family."
+      },
+      "17": {
+        "text": "The task is to establish friendship; to be friends selflessly."
+      },
+      "18": {
+        "text": "The task is procreation, to bring happiness to each other. In the relationship, people learn to be happy, be with emotions and feelings."
+      },
+      "19": {
+        "text": "The task is to become independent and develop individually, to follow your own path. Travel separately on vacation. The difficulty: \"Why do we need to be together?\""
+      },
+      "2": {
+        "text": "The goal is to achieve understanding and spiritual harmony. Learn to understand each other's values and priorities. The task is to learn from each other."
+      },
+      "20": {
+        "text": "The importance of family: the two halves have found each other and should not get separated. Even if both are married, they should leave their marriages and unite into a family. This will be a karmic experience through the official family. They will help each other but still have their own separate affairs."
+      },
+      "21": {
+        "text": "Either people should develop spiritually, or they should experience separation. But most often cases of unloyalty occurs. The task: maintain independent relationship. It’s hard to call it a family."
+      },
+      "22": {
+        "text": "The task of the couple is to have children. "
+      },
+      "3": {
+        "text": "The task involves everything related to material well-being such as work and earn money and physical aspects such as sex. Live easily. Everything here is clear. No need for transformation. Just earn more money and enjoy life together through physical contact."
+      },
+      "4": {
+        "text": "The task of the couple is to enter into official relations such as marriage."
+      },
+      "5": {
+        "text": "Maintain honesty and loyalty to each other. Infidelity is a serious violation. To prevent meeting in the next incarnation, do not cheat. And forgive unloyalty."
+      },
+      "6": {
+        "text": "The couple’s task is to go through shared relationship experiences. Stabilize and develop the relationship. The partner is like a mirror to us."
+      },
+      "7": {
+        "text": "Gain a brief experience of partnership. Quickly form a relationship and then say good bye to each other."
+      },
+      "8": {
+        "text": "People need to combine marriage and profession. There may be difficulties if someone is always at work. The task is to learn how to distribute responsibilities. Both work and have household duties. Achieve calm and balanced communication."
+      },
+      "9": {
+        "text": "The couple needs to separate for a period. They should gain experience of periodic separation. Without this, they won’t be able to communicate. Someone might go on a business trip or live separately without divorce. This is normal. They don’t jump immediately into full relationship—first meet, then move in together."
+      },
+      "title": "The task of the couple"
+    },
+    "position8": {
+      "1": {
+        "text": "Through conversation, the ability to speak openly, learning to trust each other. Through literature, dance, studies."
+      },
+      "10": {
+        "text": "One of them is obliged to do something—fulfill a duty—without objections and with understanding that something is happening."
+      },
+      "11": {
+        "text": "Through activity, initiative, motivating each other, and stimulating interest in one another."
+      },
+      "12": {
+        "text": "The situation becomes stagnant and unresolvable."
+      },
+      "13": {
+        "text": "If there are no inner changes, external changes will occur. Find new ways of earning income, change the body and transform the partnership itself."
+      },
+      "14": {
+        "text": "To accomplish the couple’s task, use rationality, clear calculation, and a cold mind. Couples often break up."
+      },
+      "15": {
+        "text": "The couple will go through all kinds of temptations and only they decide for themselves to stay in this relationship or leave it."
+      },
+      "16": {
+        "text": "It’s not easy! Follow the couple’s task plan strictly. Do not give in to weakness. Squeeze your teeth and complete the task."
+      },
+      "17": {
+        "text": "Through friendship, selflessness, and shared interests. Friendship-based."
+      },
+      "18": {
+        "text": "Gain experience through children."
+      },
+      "19": {
+        "text": "Each person in the couple must do something alone, independently. Each lives his/her own life."
+      },
+      "2": {
+        "text": "Through fatherhood, motherhood, compassion, pity, and developing intuition."
+      },
+      "20": {
+        "text": "The importance of the family. The couple cannot divorce. Two halves have found each other. Even if both are married, they should leave their marriages and unite into a family."
+      },
+      "21": {
+        "text": "The couple’s task must be fulfilled to the maximum. Involve others, including relatives abroad, to accomplish the couple’s goal."
+      },
+      "22": {
+        "text": "Rely on each other. Distance yourself but also support each other."
+      },
+      "3": {
+        "text": "Through material, tangible aspects of life, and moderation in spending money. Learn to manage finances. The task: avoid wastefulness — accumulate wealth and leave an inheritance. Learn to talk about debit and credit."
+      },
+      "4": {
+        "text": "Need to go through experiences of responsibility. Duty — people met for a specific purpose. Both partners will work through their relationship via work for the Government."
+      },
+      "5": {
+        "text": "Through honesty, sincerity, and mutual respect. By maintaining high morality. Do not lie to each other; look each other in the eyes honestly. Expenses should be only for rational needs, without wastefulness, spend honestly."
+      },
+      "6": {
+        "text": "Act only together, following the principle of partnership."
+      },
+      "7": {
+        "text": "Be active and engaged as a couple. Travel. Do not fear traveling around the world — it prevents boredom with each other. Instead of traveling, they can develop themselves. People need to combine marriage and profession. Difficulties might arise if someone is always working. The task is to learn how to distribute responsibilities (both work and have household duties). Achieve calm, balanced communication. Through fair distribution of responsibilities, agree on task sharing (there should be no disparities between partners). Budget expenses, live within means without credit. Grow together in education, development, and income, supporting each other."
+      },
+      "8": {
+        "text": "Through fair distribution of responsibilities. Reach agreements. No disparities should exist between partners. Budget income and live within means without credit. Progress together in education, development and income."
+      },
+      "9": {
+        "text": "If they resolve issues, it often takes a long time. Such couples want quick answers and results. But they need to live thoughtfully. Don’t rush. Gaining experience involves many situations, and patience is vital."
+      },
+      "title": "Through what or how the couple can accomplish their task"
+    },
+    "position9": {
+      "1": {
+        "text": "It's important to feel novelty, mutual understanding, the sense that you are heard and understood, spend time together, have long conversations, openly discuss your needs. The partner is similar age as you, shared interests."
+      },
+      "10": {
+        "text": "There is a sense of predestination. Going through trials together and learning to deal with them. The couple jointly takes care about material well-being."
+      },
+      "11": {
+        "text": "There should be a strong emotional connection, openness in resolving disagreements, mutual support, attention, and tenderness toward each other."
+      },
+      "12": {
+        "text": "Understanding each other's emotions, developing shared traditions, complementing each other, caring, and introducing romance into the relationship."
+      },
+      "13": {
+        "text": "In a steady union together until death, useful transformations in the relationship, accepting common changes as good. Changes are natural processes of everything on the Earth."
+      },
+      "14": {
+        "text": "Everything should be balanced and harmonious, rational. Matching temperaments and characters, patient and diplomatic attitude in the couple, toward feelings in general. Admirers of each other."
+      },
+      "15": {
+        "text": "Heat up the passion in the couple, maintain intrigue, be motivators in the relationship, be visible in prominent places like on stage, engage in joint games, excitement, theater, adventurous trips."
+      },
+      "16": {
+        "text": "Have a shared circle of interaction and communication, constantly build something, bring novelty into the pair."
+      },
+      "17": {
+        "text": "Have a common circle of friends, go together on vacations, to the movies, visit friends. Sex without limitations, open relationships."
+      },
+      "18": {
+        "text": "Visiting theaters, cinemas, music concerts together, with beautiful performances that touch the soul. Shared water activities such as fishing, sea trips; raising children, cozy nest-like homes, pleasant emotions."
+      },
+      "19": {
+        "text": "Appear together in public places, popular locations like theater boxes, the best restaurants with first row tables, where you are regular and desired clients. Your visit is like the sun shining. Be a bright and noticeable couple."
+      },
+      "2": {
+        "text": "In the couple accept each other as you are, feel care and a home hearth. Understand that you will be understood and supported in any circumstances. Mutual assistance."
+      },
+      "20": {
+        "text": "Family communication: everyone at the table during holidays, gathering relatives and old friends around the couple, jointly solving family issues, caring for ancestors (monuments, real estate, education), visiting meaningful places connected to their genealogy (birthplaces, cemeteries, ancestral nests). Create something inheritance-worthy (house, business), keep the union strong with full understanding of the responsibility before ancestors and descendants."
+      },
+      "21": {
+        "text": "Joint travels, support, sympathy, love, full of feelings without complexes, joy of communication, interest in new technology, curiosity about the world."
+      },
+      "22": {
+        "text": "Emotions and spontaneous reactions, jokes, spending time together, similar interests, love at first sight. Play and have fun together."
+      },
+      "3": {
+        "text": "Feeling of love, desirability of the partner, desire to have children, business and a shared home as a \"full pot.\""
+      },
+      "4": {
+        "text": "Relationship should be stable. Both partners are confident in their reliability, providing protection and material support in a patriarchal manner. Family, home, shared property."
+      },
+      "5": {
+        "text": "Complete honesty, observing traditions, shared worldview and moral values. The partner may be older than the other."
+      },
+      "6": {
+        "text": "Always be together and everywhere, genuine love and closeness, understanding that you chose each other from many options, faithfulness, shared interests, mutual concern for each other’s needs. Have a cozy love nest."
+      },
+      "7": {
+        "text": "Feeling of the successful relationship, travel, changing events, moving forward in one direction, dynamics, spending time together."
+      },
+      "8": {
+        "text": "Stability in the couple, agreement and unity, understanding and acceptance in any situation, jointly resolving official matters and documents, marriage contract."
+      },
+      "9": {
+        "text": "The partner is older, a conscious union based on reason, a union with a sense of security and partner’s emotions, managing household affairs; the union should be long-lasting."
+      },
+      "title": "Comfort zone in the couple"
+    }
+  },
+  "transcriptionPersonal": {
+    "position1": {
+      "1": {
+        "reversed": "Don’t expect that this person will discuss any questions with you. This person most likely will turn to the neighbor for discussions than to you. They might be tender (cuddle) but simply won’t be able to discuss some issues with you. There is no need to talk. You can go out together to a disco or do sport together, where no talking is required. There is some closed-offenses and the partner will feel it. Minimum words, everything without comments. Feelings are present, but words are absent.",
+        "text": "This person will be active. Very active: talking, discussing, pulling the partner into rest, dancing, sports. Will find activities for the partner."
+      },
+      "10": {
+        "reversed": "Breaks up the relationship. Does not accept much in the partner. There may be selfish financial motives involved. Interested in the reputation of your social circle. But this is insincere.",
+        "text": "Initially, this person will do nothing. And that’s fine. This person doesn’t have a need to change anything, everything is good. Opportunity to get closer to the partner. Tell the partner what you want, because this person won’t guess it on his/her own. This person is focused on developing a good relationship."
+      },
+      "11": {
+        "reversed": "Understands that it’s not really a relationship, just nonsense. Never gets pleasure from the relationship, yet always wants something. This person won’t love you, but at the same time won’t leave you.",
+        "text": "Gives strength to develop the relationship. Wants to be in it. Acts as a driving force with enthusiasm. Will not leave the partner in peace. The question is how the other partner reacts; might be difficult to sustain this dynamic. It will be exhausting."
+      },
+      "12": {
+        "reversed": "This person will demonstrate how offended he/she is and will demand for moral or financial compensation. This person won’t allow marriage (there is lack of energy). This person won’t make efforts to develop the relationship.",
+        "text": "Feels out of place and uncertain. Feelings of liking the partner and disliking are mixed. The person doesn't show mutuality, doesn’t get involved in the partner’s affairs. Deception or self-deception. If it’s a mature relationship, this person isn’t sincere with the partner. Programs related to deceptive situations. One partner will be cheating on the side. The person treats relationship as something insignificant."
+      },
+      "13": {
+        "reversed": "There will be cases of cheating from the beginning of the relationship. This relationship wont last long. This person will initially treat the partner with sarcasm.",
+        "text": "Looks bad in the couple, this person will not receive mutual feelings from the partner (unreciprocated love). This person will suffer from it and at the same time will tease the other person who doesn’t show affection."
+      },
+      "14": {
+        "reversed": "The person cannot control own desires. Wants to be with the partner but at the same time pulls the partner around.",
+        "text": "Does not show feelings, does not want the relationship to be public. Struggles with the partner but still is interested in the relationship. Something is missing. The person has framework of perception but doesn’t express his/her feelings. No emotional connection."
+      },
+      "15": {
+        "reversed": "This person acts badly towards the partner from the begging by demonstrating vulgar, inappropriate sexual behavior. Something always will happen. Financial deceptions. Making money at the partner’s expense. One partner will demand sex from the other partner. A desire to take something from the other person and use other person’s resources.",
+        "text": "This person cares about the partner. Such relationships are always visible and passionate among people. They go out together. Constantly provokes actions: sell, chang, do business. Jokes, hugs."
+      },
+      "16": {
+        "reversed": "It is unlikely for this relationship to develop. This person will destroy it with his/her own hands.",
+        "text": "This person will show demands, strictness. Ambitious motives: \"I work hard, you should do the same, let’s go!\". Leadership of this partner cannot be challenged; better to think carefully about this relationship. This partner will always require status and prospects. This is a strategic partner. From the first meeting, this person has strategic goals for the partner."
+      },
+      "17": {
+        "reversed": "No friendship. But interest in working together. There’s no warmth, but also no betrayal. People can stay in this relationship.",
+        "text": "Friendship. Shows interest in the partner. Likes to visit places, do activities together. Always looking for common ground. Friendship-based sex. These are great relationships that can develop into love."
+      },
+      "18": {
+        "reversed": "The partner will be constantly dissatisfied, offended, fighting. These are external manifestations.",
+        "text": "Feelings. Bright experiences, emotional relationships. This person will want care and attention. The partner always becomes gentle under the influence of the other one."
+      },
+      "19": {
+        "reversed": "The person trusts the partner. \"Lead me, control me!\" Over time, the other person loses his/her face and becomes a shadow of the partner: \"You can count on me!\" In their youth, it’s okay, but with age, this person will be betrayed by the partner, as he/she becomes a shadow both energetically and practically of his/her partner. Where to go? What to do? There might be cases of alcoholism.",
+        "text": "Likes to elevate above the partner. Will grow and develop at the expense of the partner. This person will not build a long-term relationship with you, will break up with the partner."
+      },
+      "2": {
+        "reversed": "This person does not care and disregards partner’s desires. This person can be rude to the partner. Acts improperly towards the other one. The person needs to learn to value the partner and be grateful.",
+        "text": "Caring, attentive, willing to help, wants to talk. This person will put in bed during difficult days. Good-natured and attentive. You are lucky."
+      },
+      "20": {
+        "reversed": "In the relationship, this person will not be engaged into developing this relationship. This person will make jokes about the partner. This person will not enter a family relationship for the reason that the partner’s family did not meet this person well.",
+        "text": "Immediate family formation. The person feels the importance of this relationship. If not marriage, then people are ready for any joint activity. Everything happens naturally."
+      },
+      "21": {
+        "reversed": "This person will protect his/her partner from other people. Both partners will degrade from this relationship and will stop developing themselves. \"This person does not breathe and does not allow the other person to breathe either\".",
+        "text": "The person will show independence in the relationship. This person needs more than just one person; someone else is needed. They cannot be only with you. If both partners are okay with this, they will hang out and live together easily and freely."
+      },
+      "22": {
+        "reversed": "Return to the relationship after periodic break ups. Ultimately, the relationship breaks apart.",
+        "text": "The person will feel a lack of certain qualities or feelings in the partner. Basically, this person is the cause of dissatisfaction. This partner mirrors and shifts own problems into the partner. Sense of lacking qualities. The lovers will not have enough feelings to each other, neutral (working) relationship."
+      },
+      "3": {
+        "reversed": "The partner will show disregard for own appearance as a sign of bad attitude towards the partner. One partner will not be interested in how the other partner looks and the other way around. This person constantly will carp at the partner’s appearance. This partner doesn’t like how the other partner looks. Greediness will kill this relationship.",
+        "text": "This person will try to look advantageous compared to the partner. Showiness is important. Feelings and aesthetics are involved. Dressing up for the partner. The man will behave confidently towards a woman, taking her to expensive restaurants, showing off, aestheticizing the relationship. This indicates height interest in the partner’s financial possibilities. The partner cannot be lower then me in society and by income. At the same time partner must always be in good shape and always be on top of everything."
+      },
+      "4": {
+        "reversed": "This person will not take lead in this relationship. Absolutely passive in the partnership. Heartless. Through thoughtless actions will attract bad luck to the partner’s affairs.",
+        "text": "At the beginning of the relationship, the person takes on responsibility and leadership. Wants to formalize marriage. Is interested in what the partner does professionally and socially. This person will inquire about occupation of the partner to ensure everyone is engaged."
+      },
+      "5": {
+        "reversed": "This person lacks complete honesty in the relationship. Shares to the detriment of the partner’s interests. At the beginning of the relationship the partner may not notice this. But since nothing will change, it will become too much. Such an attitude will become tiring.",
+        "text": "Acts honestly and conscientiously, but constantly talks about how one should live and will teach the partner how to live all the time. Needs to establish his/her image in the relationship. This person will elevate himself/herself at the partner’s expense. Shows arrogance, pressure: \"Do it like this!\""
+      },
+      "6": {
+        "reversed": "This person does not stay long in the relationship. This person will leave the relationship. Doesn’t like the partner and feels no sympathy.",
+        "text": "From the very beginning, this person will be interested in the partnership."
+      },
+      "7": {
+        "reversed": "This person will bring bad luck and even misfortune to the other person. This person will not develop the relationship. For this person, this relationship is unsuccessful. This person will say that you are not suitable for him/her and will engage you in bad situations.",
+        "text": "Quickly gets involved in the relationship, wants to be in it, gives the feeling of success. Feels good. Not rushing to marry."
+      },
+      "8": {
+        "reversed": "Always dissatisfied, constantly irritated. Demonstrates irritation to the partner (accusing you irritating him/her).",
+        "text": "Calm, able to listen, hear, resolve conflicts. Loyal, behaves harmoniously."
+      },
+      "9": {
+        "reversed": "The partner will try to solve all the issues. This person will try so much that it will irritate the partner. Impatient, intrusive, persistent. Many unnecessary movements, annoying the partner.",
+        "text": "Very thoughtful. Usually at a distance. This person will not rush into a relationship. Sometimes obstructs it. Feels that the partner is smarter and older. Will watch the partner and get irritated by the partner’s enthusiasm. Feels comfortable when the partner is somewhere at a distance, not jumping around in front of the eyes."
+      },
+      "title": "How a person will show himself externally in this relationship. What is this person's role? Does he/she want this relationship? Will he/she be satisfied with it?"
+    },
+    "position12": {
+      "1": {
+        "text": "The task is to learn to communicate, speak and understand each other with half-words. There must be joint activity. Here it is important to talk more often and show activity."
+      },
+      "10": {
+        "text": "The task is to take a passive position and observe what happens. Understand and accept."
+      },
+      "11": {
+        "text": "The person must be active, but in a proper way, without violence and beatings. However, the partner will resist in various ways."
+      },
+      "12": {
+        "text": "The goal is to give the partner an experience of uncertainty. Delay the possibility of creating a marriage. Unspoken words and misunderstandings are part of the task."
+      },
+      "13": {
+        "text": "The person with this indicator is a potential agent of change in the couple. This person may induce changes in lifestyle and thinking of the partner. In the negative, it involves betrayal and cheating."
+      },
+      "14": {
+        "text": "The task is to build relationship based on routine. Everything should be rational. Gives to the partner experience of cooling feelings."
+      },
+      "15": {
+        "text": "Marriage can become a test. You have to pass it."
+      },
+      "16": {
+        "text": "Create marriage relationship. The task is to encourage the partner to build a large family."
+      },
+      "17": {
+        "text": "The goal is to gain experience of friendship. Find common interests. The person is unlikely to fall in love with the partner and give him/her a full range of feelings. People can be friends, but the other partner may be dissatisfied. Learn to be friends!"
+      },
+      "18": {
+        "text": "Give the partner happiness and remain happy yourself."
+      },
+      "19": {
+        "text": "The task is to preserve your personality and individuality. Here you need not to waste yourself and your talents/individuality. Keep the relationship, but maintain your uniqueness at the same time and remember about your own needs and development. Do not submit completely to the partner. Then coexistence is possible."
+      },
+      "2": {
+        "text": "Learn to accept the partner, without blaming or accusing. Understand, accept and help."
+      },
+      "20": {
+        "text": "To maintain this relationship. This is testing relationship. There might be crisis moments, but the goal is to keep the relationship."
+      },
+      "21": {
+        "text": "Gain experience of freedom with this partner. Don’t focus at the partner, but help the partner to develop him/herself (give a book, take the partner abroad). Don’t stay at home!"
+      },
+      "22": {
+        "text": "Complete reset, working through karma. Previous mistakes will not affect the relationship."
+      },
+      "3": {
+        "text": "This concerns material matters such as buying property together, building house together. To have children."
+      },
+      "4": {
+        "text": "The task is to propose official partnership: \"Let's get married\" (it doesn’t matter who, man or woman, makes this proposal). This person should strive to be a leader. Impose a business-like style of relationship."
+      },
+      "5": {
+        "text": "The task is to be loyal and absolutely honest. Do not give in to provocation. Follow traditions."
+      },
+      "6": {
+        "text": "Support this relationship, work on them and preserve it."
+      },
+      "7": {
+        "text": "Strive for successful but short-term relationship."
+      },
+      "8": {
+        "text": "Remove all contradictions! Take equal obligations between spouses! The concept of \"you are my other half!\" is a priority."
+      },
+      "9": {
+        "text": "The task is to stop, temporarily interrupt or withdraw from the relationship. Remove the partner from your life from time to time. Advice: regularly take breaks from the partner."
+      },
+      "title": "Why People Meet"
+    },
+    "position2": {
+      "1": {
+        "reversed": "There are few perspectives for learning to communicate verbally. Non-verbal communication methods. Shared interests without conversations. Sports work well in this situation. Don't go shopping together; prepare a shopping list in advance because agreeing on the spot is impossible. Don't focus on contradictions.",
+        "text": "Learn to communicate, talk, and interact."
+      },
+      "10": {
+        "reversed": "Significant for the relationship and interactions but challenging. The partner sees the future negatively. The task is to reassess everything positively. See a positive future and don't focus on negatives. Separation might be for the best once emotional detachment is achieved. When no feelings are left to the other person, then you can leave this relationship and karmic ties will be broken. Negative person will make the partner unhappy.",
+        "text": "Requires constant positive. But where to get it daily? Accept the person as he/she is and focus on your own life."
+      },
+      "11": {
+        "reversed": "The person often feels discouraged, unsure what to do with this relationship. There is no faith in the relationship's strength. The person can not influence on the relationship. The partner should take matters into own hands.",
+        "text": "This is an active, persistent person in the relationship who wants everything immediately. This person will pressure the other. Advice: consider your partner’s interests, don’t pressure the other person — no one likes the pressure."
+      },
+      "12": {
+        "reversed": "There will be fears about the relationship. Problems will spill over, causing negativity both at work and home. This person attracts negative to his/her life and attracts partner for working on his/her fears (the partner will provoke his/her fears and bringing them to the surface).",
+        "text": "Talks about a growth point for this person. This person should bring spiritualization into the relationship, otherwise, it will turn bad. Advice is to build values: romance, trips, evenings by candlelight. Need to elevate the beauty in the relationship."
+      },
+      "13": {
+        "reversed": "This relationship won’t last long. It’s crucial to act quickly otherwise he/she might fall in love with someone else. It will show where I betray myself in this state of life.",
+        "text": "This person is unstable in the relationship and does not accept constancy. This person may do foolish things. How to live with this? Need positive changes: travel, renovation, pets, a change of environment. The more initiated changes, the fewer destructive ones. It might also manifest as a desire to get rich in this relationship."
+      },
+      "14": {
+        "reversed": "The person acts foolishly, trying to improve the relationship with the partner, but it ends up having the opposite effect. It's difficult for a normal partner to endure this.",
+        "text": "This relationship quickly becomes structured and rationalized, then freezes at this phase. Everything goes smoothly but without emotions. If both are satisfied, it will continue this way. But there can be disappointments and cooling feelings. No emotional explosions or sentiments."
+      },
+      "15": {
+        "reversed": "Not favorable for the relationship. Lacks human attitude to the partner. The person will dramatize everything and humiliate the partner. The task of this person is to understand that he/she exaggerates everything and acts biased in the relationship.",
+        "text": "Need to keep the partner on their toes. Experiments in all areas. The partner will constantly arouse interest in himself/herself. The partner will cheat at least once to feel himself/herself in good shape. If cheating occurred and the other partner found out, the one who cheated will use all talents to convince the partner that this case of cheating means nothing to him/her. The partner is not fully trustworthy."
+      },
+      "16": {
+        "reversed": "This relationship will break up. Property will be divided, even if it doesn’t belong to the other partner. No restoration of the relationship. Breaking dogmas.",
+        "text": "This person will do everything to keep the family together. The whole family will be involved in joint activities such as picnics. Family leisure activities and other things bring up all family together."
+      },
+      "17": {
+        "reversed": "This person won’t agree with the partner and won’t help the partner. This person entered the relationship to learn to express emotions without pressure at the partner. This relationship is a chance for personal growth.",
+        "text": "The goal is to strengthen friendship. Cooking together, raising children, engaging the partner."
+      },
+      "18": {
+        "reversed": "The person will suffer for various reasons and without reasons. The task is to calm down. Marriage is difficult for both partners. Problems, mainly concerning children, create stumbling blocks. Issues arise after the birth of children. The task is to react rationally. Children feel bad in such families due to emotional instability in the relationship between parents. One partner is burdened and unsatisfied, with constant nagging.",
+        "text": "Aim to intensify emotions, make the relationship more sensual. Themes of feelings and illusions. Always lacking emotions. Recommendations: to spend time with children, friends going to the theater and other indoor/outdoor social events. The partner always highly values a person with this indicator, but always feels that something is missing. Your partner can’t be with you 24/7."
+      },
+      "19": {
+        "reversed": "This person must strive without selfishness, as the partner with this indicator will always try to lay responsibility for his/her life at the partner. The task is not to be a suckerfish. Be a self-sufficient person.",
+        "text": "Independence, self-sufficiency. This person will not do things together with the partner. The task is to develop your own abilities and capabilities through the partner, if the partner allows."
+      },
+      "2": {
+        "reversed": "Misunderstanding between two people will increase and will highlight differences in views and positions. The partner doesn't admit his/her mistakes. Don't focus on contradictions. Each person stays with own opinion. The partner will never agree with the other partner. There is a need to change model of behavior.",
+        "text": "Try to understand and help your partner raise children, cook food, participate in your partner’s affairs. Learn to understand that this person is in your life for this."
+      },
+      "20": {
+        "reversed": "It is hard to maintain the relationship even if people stay living in the same place. External family appearances are maintained such as home and finances. The relationship doesn’t exist in fact. Anti-family and anti-partner behavior.",
+        "text": "The goal is to develop a relationship, including with your partner’s family members. The person came to give you family values."
+      },
+      "21": {
+        "reversed": "The person becomes fixed to the partner. Cases of unloyalty may occur secretly. There might be a return to the relationship even after divorce. The task is to find a hobby. There will be complaints to the partner about hindering the development of the other partner. No satisfaction and no happiness. Swinging pendulum dynamics.",
+        "text": "It’s important to develop this relationship. If not, there will be cases of unloyalty, or the person with this indicator will go into self-development. This person brings to the partner an extension of a worldview. The task is to use all opportunities for growth. It’s not guaranteed that the partner with this indicator will be satisfied with the partner’s development. The task is to give time for his/her personal pace of growth."
+      },
+      "22": {
+        "reversed": "This person will try to contribute to the relationship but inappropriately.",
+        "text": "Love is difficult. No warmth or emotional comfort. Relationships are unlikely."
+      },
+      "3": {
+        "reversed": "There might be issues with childbirth. Getting pregnant will be impossible even by doing In Vitro Fertilization (IVF). Surrogacy shall be used. The couple may have different lessons to learn. In this couple both partners have to work on their physical appearance to maintain an attractive body shape and to be dressed nicely.",
+        "text": "Requires financial action. You need to work and earn money. The person will feel like a breadwinner."
+      },
+      "4": {
+        "reversed": "This person will not be the leader in the couple. It’s not necessary for this person. It’s important for this person to submit to the partner and allow the partner to lead. How long this will last is uncertain. In this case the task is not to lose responsibility for own life.",
+        "text": "Throughout all interactions, the person will be responsible and a leader."
+      },
+      "5": {
+        "reversed": "This relationship may be dishonest. There might be cases of cheating reflecting self-betrayal or betrayal of own interests. Don’t claim the status of \"true teacher\". Learn to accept the partner’s advice. Live honestly, especially towards yourself.",
+        "text": "This partner will seek honesty and loyalty and will follow moral norms. This person acts well, sets an example for the partner, and demands the same from the partner. This person has a karmic permission to educate the partner and make decisions for the couple. The goal is to be honest but not to harm."
+      },
+      "6": {
+        "reversed": "Need to cope through collective energies. A third person is needed as two may find it boring. It could be a common child or involving siblings and friends as third parties. This expands energy and unites people. Couple will be communicating through the third party. Third-party involvement is beneficial.",
+        "text": "The task is to develop the partnership. There will be an obsession with the partner — \"my partner!\". Do not involve other people in your personal relationship. Learn to understand that you don’t need anyone else."
+      },
+      "7": {
+        "reversed": "Many issues related to the relationship will be delayed: \"Let’s get married!\" – \"No, let’s wait.\" Avoid spontaneous decisions. Frequent duty trips might become habitual. Separation for short period of time is given. The advice is to change job or take the partner to your work. The task is to stay close to the partner.",
+        "text": "The relationship seems to be successful. Control is lost. The task is to keep control over the relationship."
+      },
+      "8": {
+        "reversed": "Very difficult. The task is to build the relationship correctly and consciously, otherwise the partner might only come home to sleep. The task is to maintain your role in the family.",
+        "text": "Some roughness may appear. Efforts are needed to maintain the relationship. The partner might be taken away by work and stop paying attention to the relationship. This person needs to understand that he/she has a family and try to find time for you. Set a positive tone in the relationship."
+      },
+      "9": {
+        "reversed": "Desire to isolate from the partner should be overcome. Spend all free time with the family. Don’t prevent bringing together. Remove barriers in the relationship.",
+        "text": "It’s important for the person to get distance from the partner. Think and make decisions independently. Don’t interfere with or irritate the partner."
+      },
+      "title": "This is what the relationship is built on."
+    },
+    "position3": {
+      "1": {
+        "reversed": "The person will lose interest in the partner and stop understanding him/her. This person can withdraw from communication and stay silent in another room. The greatest talent is not to create conflicts. If the partner is not a very emotional person, this silence may suit him/her.",
+        "text": "In the future, this person will be more willing and inclined to interact. Very good in professional relationships. You can talk, exchange ideas, share professional insights, and not keep things silent. The future will be more active and proactive. The partner will invite you to seminars, get you interested in books."
+      },
+      "10": {
+        "reversed": "Financial losses may occur, pressure from other people. The person’s view of the relationship worsens. Possible break up due to uncontrollable circumstances.",
+        "text": "Not a very good indicator for normal people. One partner behaves indifferently towards the other one. This person won’t demand or advise, just will go with the flow. This is his/her style of life in this partnership. Often becomes lazy and passive, loses interest in the relationship and here everything depends on the partner."
+      },
+      "11": {
+        "reversed": "Interest in the partner is lost and this person wants to break up. The main priority is avoiding physical violence. Advice: don’t measure each other’s strength.",
+        "text": "This person will be an enthusiast and demanding in the relationship. This person will invest a lot of energy into this relationship. This person will jump into the relationship, will be clingy and won’t break up. For this person the partner is like a drug. Why does he/she need a partner? He/she needs a partner in order to strengthen his/her own power. This person will all the time demand something from the partner more and more."
+      },
+      "12": {
+        "reversed": "Complete uncertainty, a dead end. The person may turn to alcohol and get into trouble, financial hardship. The couple breaks up, and the relationship doesn’t develop. Recommendations do not help; everything is not good here.",
+        "text": "Might be a deadlock situation in the relationship with no way out such as health problems, job loss, losing someone or something. The person doesn’t see where to go next. The relationship exists because of convenience. The person won’t want to formalize it or doesn’t really understand why this person needs a marriage. There are secrets, some things hidden. The partner’s vision becomes clouded. The person won’t be sincere or open. Forecast: stagnation. The person doesn’t conflict or take action."
+      },
+      "13": {
+        "reversed": "Relationship breaks up mainly due to betrayal, deception, cheating and breach of trust. One partner will stop trusting the other, while the other partner will create situations to cause this. Trust in the relationship will be lost.",
+        "text": "This person might change in this relationship. One partner will invent different experiences and will tease the other one. His/her life will be in full swing — moving, job changes. If the partner doesn’t support these changes, this person will cheat (driven by desire for change). Financial issues may arise. Something must happen. This person will push the other partner to make money."
+      },
+      "14": {
+        "reversed": "The person makes foolish actions, tries to improve the relationship with the partner but makes things worse. It’s difficult for a normal partner to endure this.",
+        "text": "Feelings towards the partner will cool down and there will be less wish for contacts. Emotions that are not expressed. No passion. The other partner may suffer from this. One partner should ask another one: \"Does he/she want the relationship without children?\" People live peacefully."
+      },
+      "15": {
+        "reversed": "Scandals, cheating, violence, fights. One may become a victim of the other partner, violence, losses. Not favorable for the relationship.",
+        "text": "One partner may influence the other through sex, manipulate him/her. This person will have control over the partner. After gaining control over the partner, this person may cheat — \"a devil in the ribs.\" No room for drama in this relationship. There is no peace in this relationship, something always happens, scandals occur."
+      },
+      "16": {
+        "reversed": "The relationship ends. Physical Incompatibility is the reason—childlessness or relationship can be destroyed after an abortion.",
+        "text": "In the opinion of this person to have a family means not only to have a partner but also children, parents and grandparents. It’s recommended to have children. The relationship will be stable and partners will want to preserve it."
+      },
+      "17": {
+        "reversed": "There will be no friendship in the future. The relationship can be cold. One partner may close off and shut down, as the other partner might create situations that offend, leading to withdrawal.",
+        "text": "Good relationship when the partners have lived together, then started to be friends, go to movies and theaters together. They began to agree with each other. \"You entertain me, I entertain you.\" There are common interests."
+      },
+      "18": {
+        "reversed": "This person will withdraw and will refuse to have children from the partner. Entering such a relationship is not recommended. One partner may be hysterical, not wanting sex with the other partner. Other people may interfere into the relationship by giving their advices and negatively assessing the other partner. And the partner will believe it. Here there is a need to avoid scandals and hysterics.",
+        "text": "Good relationship. Over time, people strengthen their emotional connection, contact. The couple begins to love each other more and become more intimate. They consider having children. Forecast: people move towards a strong marriage with kids."
+      },
+      "19": {
+        "reversed": "One of the partners loses his/her independence, follows the partner’s lead. This person does not live his/her own life.",
+        "text": "The partners live in this relationship and prove their own independence. This relationship barely concerns or interests the person. People get older. They get an educational degree, start business — and become concentrated on their own work and things. There is no emotional connection here. One partner is happy in this relationship, living a full life, while the other is not as satisfied."
+      },
+      "2": {
+        "reversed": "This person will not learn how to understand the partner better. This person won't forgive offenses and will start to get offended. The person is sensitive but makes wrong conclusions. This person won’t be able to understand the reasons of the partner’s internal worries and states. The reaction will turn on after the first scandal. It overwhelms the person. The death of one of the partner’s parents also exacerbates this. It is not malicious; essentially, it is a misunderstanding. Partners need to learn to explain the reasons for their misunderstandings.",
+        "text": "Over time, the person will learn to understand and respect the partner more. This person will participate in the partner’s activities, help around the house, at work, and take care of his/her partner. This person will accept the partner’s motivation and will avoid family conflicts. This person will always smooth the situation."
+      },
+      "20": {
+        "reversed": "This person does not want to be in a relationship: \"I'm not ready yet!\" Most likely, the couple will break up. There will be emotional events. People cannot live under the same roof.",
+        "text": "The relationship will be officially formalized through registration of marriage, and children will be born. Everything is traditional."
+      },
+      "21": {
+        "reversed": "This person feels pressure from the partner, as if being closed off. Attempts to break free from the relationship will take place, but after such \"breath of fresh air,\" this person will return to the relationship again. This is how this person gains understanding of how to live further.",
+        "text": "The person with this indicator feels free; he/she needs independence in this relationship. This person does not want to be accountable. This person has strong potential, and the partner is \"small\" for him/her. Or one partner begins to develop intensely while the other remains behind. Advice: the second partner should develop even more powerfully. But from the partner’s side, there will be distrust: \"Where is he dragging me?!\""
+      },
+      "22": {
+        "reversed": "Periodically, this person will want or not want this relationship. Like a pendulum: hope for the relationship or not. A complicated state in the relationship. Essentially, there is no real relationship.",
+        "text": "Often a person exits such relationship. In other cases, the person doesn’t see prospects in this relationship. It feels empty; there’s no fulfillment. There should be common interests."
+      },
+      "3": {
+        "reversed": "This person will spend partner’s money and mortgage his/her property. This person will be the cause of financial losses for the couple. As a result, conflicts arise. The mildest scenario is when one partner tells the other that he/she earns little and needs to earn more. It’s necessary to plan expenses and learn to save money.",
+        "text": "The relationship will be ennobled and this person will be a breadwinner in the family. One partner will dress up beautifully, decorate herself and the house. The other partner will have an internal need to earn money. Advice: incorporate shared aesthetics into the relationship (beautiful furniture, restaurants, hotels)."
+      },
+      "4": {
+        "reversed": "This person is willing to obey and remove responsibility from himself/herself. This person will wait for the partner to solve all problems. Meanwhile, this person will try to remain the leader in the couple. Advice: don’t command but allow your partner to decide and earn the recognition.",
+        "text": "The person will feel the importance of this relationship. This person will behave seriously and will officially register the marriage. Work will be a priority for this person. The partner will take responsibility in crises."
+      },
+      "5": {
+        "reversed": "Deceptions, cheating, betrayals. This person will not take into account the interests of the partner in difficult situations. Resentments, disappointments, loss of trust. Everything accumulates over time. Resentment towards the partner may occur as a result of the infringement of the partner’s interests. Over time, it snowballs. Advice: change yourself. Don’t blame the partner for your own sins.",
+        "text": "Gives guarantees of loyalty and fidelity. This person is decent in developing the relationship: if a fur coat is needed — this person will buy it without questions. This person will consider the partner’s interests. Often starts getting involved when the partner starts a business or gets a promotion. Follows social traditions."
+      },
+      "6": {
+        "reversed": "A person loses interest in the partner and often leaves this relationship. Advice: end this relationship.",
+        "text": "Over time, this person will improve his/her partnership qualities and affirm his/her feelings. Gets involved in the events that bring the couple closer — trips, romantic events — after which they become more connected. Advice: spend more time together just two of you as a couple without outsiders. The couple will declare: \"We are a couple.\" It’s important to offer each other something to do together such as to go shopping. In work relationships, couple handles things better than in teams. They will achieve more together."
+      },
+      "7": {
+        "reversed": "This person doesn’t leave quickly, finds the relationship burdensome, lack of easiness, and doesn’t see how to fix the relationship. The prognosis is not good. Advice: it will be impossible to restore this relationship.",
+        "text": "The relationship is short-lived; interest arises and then fades. This is well seen after a joint trip. They return no longer as a couple. Alternatively, career success is followed by a loss of interest in the partner. What’s good that this person doesn’t notice negative sides in the partner."
+      },
+      "8": {
+        "reversed": "Not good. Life difficulties happen to one of the partners, and the other begins to interfere. The person does not restrain himself and his/her indignation. The partner feels uncomfortable. The reaction occurs during the events that violate the person’s interests, causing him/her to lose the balance. The partner receives irritation from this. This person will be constantly dissatisfied with the partner.",
+        "text": "The relationship can potentially integrate work and personal life. This person is the main one in the couple and knows how to make the relationship rational and calm. This person understands the value of the relationship. The personal calmness brings peace to the relationship. There are no feelings or emotions, and no jealousy because of that. It is a reliable indicator."
+      },
+      "9": {
+        "reversed": "This person cannot step back from the conflict. Most probably this person won’t use his/her wisdom and experience in relation to the partner. Advice: stop influencing the partner with your clever orders. Let the partner decide and resolve all issues on his/her own.",
+        "text": "This person needs solitude, to be alone and to have personal activities. Over time this person will lose interest in shared activities and withdraw into his/her personal life. Aversion may develop."
+      },
+      "title": "The future of the relationship. Factual forecast."
+    },
+    "position4": {
+      "1": {
+        "reversed": "This person does not consider the partner as an intelligent person and does not take him/her seriously. This person will not seek advice from the partner because this person is not interested in the partner’s opinion. Also this person will not want to spend time with the partner. Negative attitude.",
+        "text": "The person will like the partner—intelligent and educated. This person will constantly come to the partner for receiving an advice and enjoy engaging conversation. Being with such a partner will inspire the person to seek the knowledge. This person likes movements and manners of the partner."
+      },
+      "10": {
+        "reversed": "There is a feeling that something is wrong in the relationship. The relationship feels undesirable. This person constantly points out many shortcomings and constantly talks about it in the form of a monologue. There might be a situation where the relationship becomes impossible due to problems in sex.",
+        "text": "This person very positively perceives the partner—not analyzing anything, no complains and no comments."
+      },
+      "11": {
+        "reversed": "Lacks motivation in the relationship, but blames the other person. This person is not interested in the relationship, but makes claims to the partner. No sexual interest—the partner is to blame, but not himself/herself. This often leads to divorce.",
+        "text": "This person is interested in the relationship, shows enthusiasm and initiative. He/she is quick and passionate."
+      },
+      "12": {
+        "reversed": "The relationship is meaningless. Partners cannot stay together for long. No place to live, they live without thinking. Marry despite the circumstances (breakup, then marrying the first person available due to hurt). Gives a false rosy outlook. This person may idolize the partner but be deeply mistaken.",
+        "text": "Difficult to perceive the qualities of the partner. There’s no motivation or prospects. The relationship might last if the partner shows interest in the talent of the partner. Otherwise, the relationship seems invisible or meaningless."
+      },
+      "13": {
+        "reversed": "This person is obsessively in love with the partner but lacks objective assessment of the partner. Suffering and love due to an objective vision. Mutual disappointment.",
+        "text": "Irrational, unrequited love. Overestimation of own feelings; readiness to cheat on the partner. Sometimes even becomes a victim of cheating. It’s a misconception about own feelings. This person needs to take a closer look at the partner. This person is attracted to extravagance and non-standardness in his/her partner."
+      },
+      "14": {
+        "reversed": "There are many complexes that need to be overcome. The person makes foolish mistakes in relationship, surprising even himself/herself. This person must win the partner’s favor no matter what, even if this person doesn’t love him/her, like in sport.",
+        "text": "Displays restraint and coldness towards the partner. Very difficult to open up. Always maintains distance. There is no trust and no feelings. As a result, there will be no desire to be in contact. If people are in the relationship, it’s better if the partner does not touch his/her partner and goes on duty trips."
+      },
+      "15": {
+        "reversed": "This person will try to change the partner. There is a lot of lying. The motives are dishonest and insincere. This person says things he/she doesn’t mean, lies. This person exhausts the partner mentally and drives the partner crazy. There is no peace. In love, this person wants the partner to seduce him/her. Otherwise, violence, fights and scandals may occur. There’s a feeling that the partner will cheat on this person at any moment.",
+        "text": "There is a sexual undertone in the relationship. This person will be jealous and quickly propose marriage for sex. It’s mainly about sexual energy and attachment through sex."
+      },
+      "16": {
+        "reversed": "This person will not want to marry his/her partner. This person will avoid communication with the partner’s relatives and friends. This person will create situations that lead to breaking up and will do everything to achieve this. In this situation this person will leave the relationship and won’t regret it. They may even harm the partner’s reputation.",
+        "text": "This person has a desire and tendency to involve his/her partner in all his/her activities. If this person sees that the partner is hungry, he/she will collect money and rush to buy food. This person will build a house, will propose and will create a family."
+      },
+      "17": {
+        "reversed": "No friendship, criticism.",
+        "text": "An optimist, for whom it is interesting in the relationship. This person will always be interested in interests of the partner. There are blissful, good feelings in such a partnership."
+      },
+      "18": {
+        "reversed": "Mostly related to emotions. This person will demand love from the partner and constantly wait for it. But still, something will be missing for a full relationship. This person will not be satisfied. There might be pregnancy or fear of pregnancy (as a result, pregnancy does not occur for some time).",
+        "text": "Good. It gives a sense of happiness—bright impressions, vivid emotions. This person immediately wants to have a child as a gift to the partner. It’s like sharing happiness with the partner. Partners may see a figure of their parents in their partners. Emotions are perceived as happiness here."
+      },
+      "19": {
+        "reversed": "It’s not about feelings. There is a desire simply to get married in order to shift the responsibility for the marriage and oneself onto the partner.",
+        "text": "There are no mutual feelings. This is not calculation or deception. Simply there is no mood for a relationship. Each partner will live according to his/her own interests."
+      },
+      "2": {
+        "reversed": "The person is not inclined to understand the partner. He/she will not forgive, will not hel, and does not want children in this relationship.",
+        "text": "This person understands the partner well, but sometimes it’s a misconception. One partner likes that the other partner is soulful, warm understanding, and treats first partner well. This person likes the attention and courtesy of the partner. The other partner appreciates what the first partner is doing at home making it cozy and a good place to come back. Everything about them suits both. These partners are suitable for creating a family."
+      },
+      "20": {
+        "reversed": "Manifests as rejection of the partner and unwillingness to create a family. It will appear after karmic events and there will be a feeling as if the partner has been replaced by someone else. This person will hate the partner but won’t admit it and will claim everything is fine. This is not a family.",
+        "text": "Sees a person and immediately feels that they are soulmates. This person immediately realizes that wants to live with the partner. Introduces him/her to the family. Finds the relationship important and respects the partner."
+      },
+      "21": {
+        "reversed": "The person renounces himself/herself just to be with this person. The partner may neglect him/her but cannot let him/her go.",
+        "text": "This person will not obey your demands or wishes. He/she will do what he/she wants and will cheat. If this person’s libido is weak, then his/her partner will cheat on him/her. Even if the partner is chaste, there will still be situations to work through related to the topic of cheating."
+      },
+      "22": {
+        "reversed": "A gap between people.",
+        "text": "The person doesn’t know what to do with this partner, because he/she loves the partner, but still feels empty inside. There are no feelings inside."
+      },
+      "3": {
+        "reversed": "This person dislikes something in the partner’s appearance. This person does not want to help around the house. Endless complaints about the partner’s looks. Poor attitude towards the partner’s child. May use the partner’s money and give nothing in return. Does not want to do anything together with the partner.",
+        "text": "This person likes the external appearance. The person is attracted to the partner. Mutual attraction develops and partners will want to have something in common (a hobby, business, communication). They want to have children; one partner will want to continue himself/herself in the offspring."
+      },
+      "4": {
+        "reversed": "This person will not take responsibility. This person does not see possibility of marriage and does not see the partner as a husband or wife. This person will never marry the current partner.",
+        "text": "This person wishes to formalize the relationship. This person takes responsibility for the family and won’t let it down."
+      },
+      "5": {
+        "reversed": "Suspicion, mistrust, nagging. In any kind of relationship, it is a bad sign.",
+        "text": "Loyalty, honesty, activity, sincerity."
+      },
+      "6": {
+        "reversed": "The person finds it difficult in this relationship. There will be emphasis on disagreements: \"You promised! You said! But why?\" There will be feeling that the partner is not suitable—the entire situation seems wrong.",
+        "text": "Feeling that the partner is needed and is a good person. The couple will spend time together."
+      },
+      "7": {
+        "reversed": "Unstable situation; such a partner will look at the other as a loser. Internally, there is a sense of negativity about the relationship itself.",
+        "text": "Easy, informal relationship. The person feels the relationship is great—external gloss. Delight, euphoria, as if idolizing the partner. Both people feel good and easy."
+      },
+      "8": {
+        "reversed": "Uncomfortable in the relationship. There will be a feeling that there is a need to sacrifice something—either work or the relationship. Here we talk about overall incompatibility.",
+        "text": "Peaceful, relationship is perceived positively. This person sees the partner as a well balanced person. This person feels good in the relationship and the relationship does not interfere with other areas of his/her life. But it is a bit boring. Such relationship lasts long and does not cause stress."
+      },
+      "9": {
+        "reversed": "This person believes there is no need to get close to the partner because the other person doesn’t deserve it. The situation in which people find themselves and this relationship itself are not entirely worthy. In marriage, there is internal disagreement with the relationship.",
+        "text": "Creates suspicion. This person will try to delay entering into the relationship. This person will collect information and postpone. He/she values the partner’s experience and age, applying his/her own past relationship experience. This person will pass new relationship through the prism of his/her previous experiences."
+      },
+      "title": "The qualities for which the partner loves or does not love the partner"
+    },
+    "position5": {
+      "1": {
+        "reversed": "The person will lose interest in the partner and will stop understanding him/her. This person may withdraw from communication. The greatest talent is not to confront issues. If the partner is not a very emotional person, then this silence may suit him/her.",
+        "text": "In the future, this person will be more willing and prepared to engage actively. Very good in professional relationships. Here people can talk, exchange ideas, share professional moments openly. The future will be more active and initiative-taking. The couple will have active social life engaged together in different social events."
+      },
+      "10": {
+        "reversed": "There might be financial losses, pressure from other people from the side. The person’s perception of the relationship worsens. Breakup due to circumstances beyond the control is foreseen.",
+        "text": "Not a very good indicator for normal people. One partner behaves permissively towards the other. This person will not demand or advise, he/she will go with the flow. This is this person’s style of life in this partnership. Often becomes lazy and weak-willed losing interest in the relationship. Here everything depends on the partner."
+      },
+      "11": {
+        "reversed": "Interest in the partner is lost and this person wants to break up. The most important thing here is that everything should happen without physical violence. Advice: don’t test each other’s strength.",
+        "text": "The person will be enthusiastic and demanding in the relationship. This person will invest a lot of energy into this relationship. This person will jump into the relationship, be insistent and won’t give up. For this person, this partner is like a drug. Why does this person need a partner? The answer is: in order to increase his/her own strength and power. It doesn’t bring peace. Forecast: the partner will increase his/her demands more and more."
+      },
+      "12": {
+        "reversed": "Complete uncertainty, a dead end. The person may start consuming a lot of alcohol and get into trouble, financial problems. The couple breaks up. The relationship does not develop. Everything is not good here.",
+        "text": "A deadlock situation may occur. No way out (health problems, job loss, losing someone or something). This person doesn’t see where to go next. This person stays in this relationship for convenience. This person will not want to formalize the relationship and sincerely won’t understand why the partner needs marriage. There will be secrets and hidden things. The view of the partner becomes clouded. The person will not be honest and open. Forecast: stagnation. The person does not create conflicts but also does nothing."
+      },
+      "13": {
+        "reversed": "The breakup is mainly due to betrayal, deception, unloyalty and undermining trust. One partner will stop trusting the other and the other will create situations for this to happen. Trust in the relationship will be lost.",
+        "text": "This person may change in this relationship. One partner will create different impressions, tease the other one and his/her life will be full of different events such as relocations and job changes. If the partner does not support these changes, this person will cheat on the partner as a wish of change. There may be financial issues. Something must happen — this person will motivate the partner to start making money."
+      },
+      "14": {
+        "reversed": "This person makes foolish acts, tries to improve the relationship but ends up doing the opposite. It’s hard for a normal partner to endure this.",
+        "text": "There will be a cooling of feelings towards the partner with less desire for contact. Feelings are not expressed. There’s no fire in this relationship. The second partner may suffer from it. It’s necessary to ask the partner: \"Does he or she want a relationship without children?\" People live peacefully this way."
+      },
+      "15": {
+        "reversed": "There are scandals, cheating, violence, fights. One partner may become a victim of the other partner or suffer loss.",
+        "text": "In the relationship one partner may influence the other through sex, manipulate the partner. This person will have control over the partner. After gaining influence, this person might cheat on the partner. In such relationship try to avoid drama. There’s no peace. Constant conflicts and scandals happen."
+      },
+      "16": {
+        "reversed": "The relationship ends. There is physical incompatibility with the partner, childlessness or the relationship may break after an abortion.",
+        "text": "There will be a desire to have children, grandparents near by. It is recommended to have a child; otherwise, one partner is insufficient, the partner needs big family. The relationship is stable and couple will want to maintain it."
+      },
+      "17": {
+        "reversed": "In the future, there will be no friendship. Cold relations may develop. One of the partners will withdraw and shut down because the other can create such situations, leading to hurt feelings and withdrawal.",
+        "text": "It is a good relationship where the partners have lived together, then started to become friends, go to cinema and theaters together. The couple began to agree with each other. \"You entertained me, I entertain you.\" They share common interests."
+      },
+      "18": {
+        "reversed": "The person will close up and refuse to have children from the partner. Entering such a relationship is not advisable. One partner might be hysterical, refuse sex with the partner. Other people may interfere by giving advices and criticizing the other partner. The partner might believe them. No scenes or scandals are necessary.",
+        "text": "Good relationship. Over time, the people strengthen emotional contact. The couple begins to love each other more and bond closer. They consider the possibility of having children. Forecast: people tend towards a strong marriage with children."
+      },
+      "19": {
+        "reversed": "One of the partners loses his/her independence and follows the partner’s lead. This person does not live his/her own life.",
+        "text": "The partners live in this relationship and prove their independence. This person is not concerned and doesn’t show interest in the relationship. People mature. They earn a degree, start a business — their own affairs absorb them. There is no emotional connection here. One partner feels good and satisfied and lives fully his/her life in this relationship, while the other feels not so good."
+      },
+      "2": {
+        "reversed": "The person will not learn to understand better the partner. This person will not learn to forgive offenses and will take offense himself/herself. The person remains sensitive but draws incorrect conclusions. This person won’t understand the reasons for the partner’s internal anxiety and emotional states. Such scenario switches on after the first scandal. It changes the person. The death of a parent also worsens the situation. It is not malicious. In fact, it is a misunderstanding. It is necessary for partners to learn how to explain to each other the reasons for the misunderstanding.",
+        "text": "Over the time, this person will learn to understand better and respect his/her partner. This person will participate in the partner’s life, help him/her around the house, assist with work and take care of the partner. This person accepts partner’s motivation and do not cause scandals in the family. This person will always smooth out conflicts."
+      },
+      "20": {
+        "reversed": "This person will not want to be in a relationship: \"I’m not ready yet!\". Most likely, a break up will occur. There will be emotional events. People cannot live under the same roof.",
+        "text": "The relationship will be officially formalized by a marriage. A family will be created."
+      },
+      "21": {
+        "reversed": "There is a feeling of pressure from the partner, as if the person is being closed off. There are attempts to break free from the relationship, but after a \"breath of fresh air,\" this person returns to the relationship again. This is how this person gains understanding how to live further.",
+        "text": "A person with this indicator feels free. This person needs independence in the relationship. He/she does not want to subordinate. This person has strong potential and the partner is too \"small\" for him/her. Or one partner begins to develop strongly, while the other remains behind. Advice: the second partner should develop even more. But from the partner’s side, there will be distrust: \"Where is he/she taking me?!\""
+      },
+      "22": {
+        "reversed": "This person will periodically want or not want this relationship. Like a pendulum: sometimes there is hope for this relationship, sometimes there is no. It’s a complicated state in the relationship. Essentially, there is no real relationship.",
+        "text": "Often this person leaves such relationship. In other cases, this person does not see prospects for the relationship. It feels empty with no fulfillment. There should be common interests."
+      },
+      "3": {
+        "reversed": "Negatively impacts the relationship. This person will spend the partner’s money and mortgage his/her property. This person will cause financial losses for the couple. As a result, conflicts will arise. The mildest scenario is when one partner tells the other that he/she doesn’t earn much money and needs to earn more. It’s necessary to plan expenses and learn to save money.",
+        "text": "This person will ennoble the relationship. This person will be a breadwinner in the family. Partners will divide responsibilities equally and one partner will take care of the house while the other partner will earn money. Advice: introduce shared aesthetics into the relationship (beautiful furniture, restaurants, hotels)."
+      },
+      "4": {
+        "reversed": "This person is willing to obey and relieve himself/herself of responsibility. This person will wait for the partner to resolve all issues. At the same time, this person will try to remain as the leader in the couple. Advice: do not command, but allow the other to decide and earn praise.",
+        "text": "The person feels the significance of this relationship. They will behave seriously and will officially register the marriage. For this person work will be a priority. This person can be stern or cold. This partner will take responsibility in crisis situations."
+      },
+      "5": {
+        "reversed": "Deceptions, betrayals, cheating. This person will not consider the partner’s interests in difficult situations. Resentments, disappointments, loss of trust. Everything accumulates over time. Resentment towards the partner may develop due to infringement of the partner’s interests. Over time, it snowballs. Advice: change yourself. Do not blame the partner for your own sins.",
+        "text": "Provides a guarantee of loyalty and devotion. This person is decent in developing the relationship: if the partner needs a fur coat, this person will buy it without hesitation. This person considers the partner’s interests. Often turns on when a person starts doing a business or gets a promotion. Follows the traditions of society."
+      },
+      "6": {
+        "reversed": "This person loses interest in the partner and often leaves the relationship. Advice: break off this relationship.",
+        "text": "Over time, the person will improve his/her partnership qualities and will get confirmed in his/her feelings. This scenario turns on often when there are events that bring the couple closer — trips, romantic events — and afterwards the couple becomes more united. Advice: spend more time together without third parties. The couple will declare about themselves that they are a couple. It’s important to propose something to each other and go do many things together such as shopping for example, because the couple will achieve more together."
+      },
+      "7": {
+        "reversed": "This person doesn’t break up quickly, finds the relationship burdensome and lacks easiness. This person does not see how to fix the relationship. Advice is to leave this relationship because restoring it is unlikely.",
+        "text": "The relationship is short-lived. Interest appeared and then faded. This is clearly visible after a joint trip. They return no longer as a couple. Alternatively, it could be a career rise followed by a loss of interest in the partner."
+      },
+      "8": {
+        "reversed": "Not good. Difficulties occur in the life of one of the partners and the other partner begins to hinder. This person cannot control himself/herself and his/her indignation. The partner begins to feel uncomfortable. The scenario switches on during the events that violate the person’s interests, causing the partner to lose the balance. The partner receives irritation from this and will constantly be dissatisfied with the partner.",
+        "text": "It offers the potential to combine work and relationship in the future. This person is a leader in this couple, who can make the relationship rational and calm. This person understands the value of the relationship. His/Her personal calmness brings peace to the relationship. There are no feelings or emotions involved in this relationship, thus there are no complaints because of it. This is a reliable indicator."
+      },
+      "9": {
+        "reversed": "This person doesn’t know how to step away from the conflict. This person will not use his/her wisdom and experience towards the partner. Advice: \"Stop influencing the partner with your clever orders. Give the partner an opportunity to take his/her own decisions and resolve the issues.\"",
+        "text": "This person needs solitude, time alone, to have his/her own activities. Over time, this person will lose interest in common activities with the partner. This person will avoid other people and will withdraw into his/her own life."
+      },
+      "title": "What the relationship will lead to"
+    },
+    "position6": {
+      "1": {
+        "reversed": "This is a negative impression from the first meeting. During the encounter, there was neglect shown. A scandalous situation at the very beginning. This person always expresses disagreement with the partner.",
+        "text": "The person experienced intellectual interest upon meeting, became intrigued. Someone said something interesting and jointly did something. The partner said something unusual and intellectual, which amazed the partner. The person was attracted by the manners and gestures of the other person."
+      },
+      "10": {
+        "reversed": "There might be possible problems such as external situations (studying abroad for example). There is no joy and no lightness in this relationship. Everything exists, but happiness is missing. Feels bad inside. A heightened sense of \"bad.\"",
+        "text": "The person entered your life without considering a relationship. This person won’t change the relationship because it is fine as it is for him/her. Everything falls into place naturally. Why change anything? Thoughtlessly, easily, well."
+      },
+      "11": {
+        "reversed": "The person enters the relationship without enthusiasm or initiative. There is no place to live and no interest in the relationship. Feeling of low self-esteem.",
+        "text": "This person is initially aggressive, he/she will find fault. This person will tell you how to live. The actions that the partner takes towards you can destroy you. Psychologically it is difficult to be in such relationship. Psychotherapy will be needed. It’s better to change the partner."
+      },
+      "12": {
+        "reversed": "Such a relationship arose due to a ridiculous outstanding situation (pregnancy, no place to live). This person does not understand how to get out of this relationship. This is a relationship at a distance. The question of moving is unclear (what to do with the children, with their schools).",
+        "text": "No serious intentions. Does this person need this relationship or not? This person will not marry the current partner, situation will be unclear."
+      },
+      "13": {
+        "reversed": "The person will not try to build a relationship. This person will break up the relationship.",
+        "text": "The person enters into a relationship but is not suitable for it himself/herself. This person won’t be honest at all. There will be unloyalty, hurt feelings and insincerity towards the other person."
+      },
+      "14": {
+        "reversed": "Disappointment in the partner, cooling off. One partner is restrained and harsh in judgments. It is difficult to understand this relationship. It gives attachment to the partner. It is impossible to get out of the relationship.",
+        "text": "The person with this indicator will be indecisive towards the partner, will hold back and slow down the process of getting together. This person will not share warmth or money with the partner. There is no emotional comfort. There may be a social status gap or situation when partners live in different cities."
+      },
+      "15": {
+        "reversed": "Jealousy, nitpicking over small things. One partner will not restrain him/herself in this relationship and won’t hide negative manifestations.",
+        "text": "Everything is at the level of instincts. This is not sympathy, not love, this is sexual attraction. This person behaves inappropriately, provokes, argues, constantly wants something from the partner, teases the other person. Humiliates the partner, doesn’t understand him/herself why he/she behaves this way."
+      },
+      "16": {
+        "reversed": "One of the partners will have not serious relationship. This person won’t see the future with this person. If there is marriage, then it will be nominal. The relationship cannot be maintained due to different family traditions and beliefs. Over time, this relationship will fall apart, just a matter of time. In the family someone will distance and will live his/her own interests.",
+        "text": "Immediately involves the desire to interact with this person. It is difficult to leave this relationship, the partner is assertive. This person starts meeting your entire family. There is movement, many events and meeting different people. This person wants to meet all your friends."
+      },
+      "17": {
+        "reversed": "There is no friendship due to differences in views and interests. There are no feelings. This person won’t invite the partner to his/her friends, total separation.",
+        "text": "Sounds good as a friendship, but not love. There are common interests, everything is easygoing. A common circle of friends—this is at the beginning of the relationship."
+      },
+      "18": {
+        "reversed": "This is not love, although the person thinks it is. It is nervousness. Always on nervous. Emotions over small things. Very difficult hyper-control, very hard to negotiate, endless emotions and questions.",
+        "text": "Love. Sincere, soulful with all his/her heart. Finds joy in communication, happiness being next to you."
+      },
+      "19": {
+        "reversed": "This person is ready to surrender to the partner’s will. Men are henpecked. This person will not want to part with the one whom he/she entered into a relationship, surrendered the power in favor of the partner. No personal awareness.",
+        "text": "Two people meet. Pure egoism. This person insists on his/her own leadership. There are no feelings and no gifts. The woman will try to be the leader in the couple. There is no emotional warmth."
+      },
+      "2": {
+        "reversed": "Lack of understanding. People have different values, disagreement and even disgust.",
+        "text": "One of the best impressions. Intuitive understanding of each other, as if they have known each other for a long time. "
+      },
+      "20": {
+        "reversed": "This person is not ready to enter close relationship. This relationship will be broken.",
+        "text": "Amazingly good. From the first meeting, this person perceives the partner as his/her other half, immediately wants to create a family. Like karmic memory. Good in family relationships, people help each other, give advices. There is a feeling of kinship and blood connection."
+      },
+      "21": {
+        "reversed": "Obsessiveness and complete fixation on the partner. The partner is the center of the Universe.",
+        "text": "Very boring in this relationship. There is no loyalty to the partner. This person does not sacrifice own interests for the sake of the other person."
+      },
+      "22": {
+        "reversed": "Feelings of emptiness. Relationship towards the partner is about nothing. Might form a relationship, marriage, but then happiness is absent. Life needs to be filled with content.",
+        "text": "This person did not create a specific image of the partner. This person does not dwell on the partner's characteristics. The relationship is neither good nor bad."
+      },
+      "3": {
+        "reversed": "This person dislikes the appearance of the partner. Even if the person is physically attractive, it causes revulsion and disgusts this person. Problems with conception, infertility.",
+        "text": "Physically attracted to the partner. This person finds the other person has a very charming voice or charisma. Financial interest: \"What a beautiful car you have!\""
+      },
+      "4": {
+        "reversed": "This person will not take the relationship seriously and will not marry current partner. As a forecast — divorce is foreseen. This person is not ready for a relationship. This person will only take the time of the partner.",
+        "text": "People meet and immediately this person understands that he/she needs to start a relationship. This person takes the relationship into own hands."
+      },
+      "5": {
+        "reversed": "This person will betray and is ready for cheating (not necessarily sexual). Betrayal of interests. People have different worldviews.",
+        "text": "Perceived as loyalty to the partner's interests. Unloyalty is possible, but if it happens, the person will honestly tell everything to the partner."
+      },
+      "6": {
+        "reversed": "One partner does not perceive the other as a true partner. This person will marry someone else. This person will only sleep and go out with this partner, nothing more.",
+        "text": "The other person is perceived as a potential partner. Everything they do, they want to do together."
+      },
+      "7": {
+        "reversed": "This person runs away. There are inexplicable situations and this relationship stop to exist. The partner is either not interesting or not worth interest. Do not enter into this relationship. The partner is not interested in you.",
+        "text": "Nothing serious. The partner is not inclined towards a serious relationship. This person prefers light, formal relationship until the first difficulties arise. This person will get lost for a while and there will be no common future with this person."
+      },
+      "8": {
+        "reversed": "This relationship will hinder the development of one of the partners. Negativity comes from one of the partners towards the other. This person will keep the other in a state of nervousness.",
+        "text": "The relationship is fine. There is no love or genuine interest in the other person. This person wants light formal comfortable relationship until first difficulties will arise. It’s easy to enter such relationship and stay there."
+      },
+      "9": {
+        "reversed": "The partner with this indicator is not ready for the relationship and shows immaturity. This person will not take the step into the relationship. This person may be already married and there will be lack money. Marriage is unlikely. This person will delay entering the relationship. When this person enters the relationship, he/she will live separately.",
+        "text": "This relationship will cause stress and will be tense. It is an immature relationship. There might be a significant age difference. There will be tensions. Someone or something prevents these people from getting closer. The relationship is about nothing, someone is not ready here."
+      },
+      "title": "First Impression of Acquaintance"
+    },
+    "position7": {
+      "1": {
+        "text": "The partner's task is to communicate more in the relationship, to travel together, and to attend cultural events. Develop communication skills with the partner, as the partner may lack this quality or have it insufficiently. This can be achieved through profession or intellectual work."
+      },
+      "10": {
+        "text": "The task is to influence the relationship as little as possible, accepting reality as it is."
+      },
+      "11": {
+        "text": "It is strictly prohibited to strengthen your position in the couple overwhelmingly. This partner should chose a passive position in the relationship."
+      },
+      "12": {
+        "text": "The task is to present the partner with the experience of uncertainty. The person is honest with the partner but has no power to influence the situation. This situation is created for the partner and the person is the lesson’s executor."
+      },
+      "13": {
+        "text": "This task involves making some changes, transformations or destructions."
+      },
+      "14": {
+        "text": "The task is not significantly change the relationship but maintain stability. There may be cooling feelings or a break up. Such relationship can last long but without feelings."
+      },
+      "15": {
+        "text": "The task is to provoke, to be the driving force in the relationship. It is always a state of play and deception. Provoking the partner into noble acts. Being a conduit of sexual attraction."
+      },
+      "16": {
+        "text": "The task is to create a family, a family business and have children. The task is to unite two families into one. This acts as a safeguard in the relationship. This person will never leave his/her family."
+      },
+      "17": {
+        "text": "The task is friendship, sharing common values is necessary. Instill optimism in the partner: \"You will succeed!\" The task is to enter the partner’s social circle."
+      },
+      "18": {
+        "text": "The task is to give the partner happiness and to become truly happy oneself. It’s about emotional openness and soulful relationship."
+      },
+      "19": {
+        "text": "Develop one’s own individuality within the pair. It’s strictly forbidden to sacrifice oneself for the partner."
+      },
+      "2": {
+        "text": "Learn to understand the partner. Understand and forgive. It’s necessary to know your partner’s psychology and the reasons for his/her behavior."
+      },
+      "20": {
+        "text": "It is important for a person to realize that this relationship is significant. This couple needs to create a family."
+      },
+      "21": {
+        "text": "The task is to free oneself from the bonds of this partnership. Cheating may occur. A triangle in relationship is possible. Shared travel is also a possibility."
+      },
+      "22": {
+        "text": "There are no specific tasks set for the person."
+      },
+      "3": {
+        "text": "The task is to support financially the partner. To do this, you must be financially secure yourself. The person with this indicator should make the partner’s life full, meaningful and rich."
+      },
+      "4": {
+        "text": "Take leadership in the relationship. This person is the main in the pair. This person values official partnership in the relationship. It's important for this person. Official marriage is mandatory here."
+      },
+      "5": {
+        "text": "The task is to remain faithful. Deception and cheating are not allowed. Behave correctly. This person should show an example in this relationship, elevating the relationship to a higher level such as honest and idealistic."
+      },
+      "6": {
+        "text": "A comprehensive development of partnership qualities is required. Move towards understanding your partner. Always focus on developing partnership qualities both within yourself and towards your partner. Everything is achievable through agreement."
+      },
+      "7": {
+        "text": "Achieve beautiful, successful but short-term relationship."
+      },
+      "8": {
+        "text": "The person's task is to focus on own activity or business and the task is to involve the partner to join him/her in this activity. This is a calm relationship."
+      },
+      "9": {
+        "text": "Experience of separation is needed—temporarily or permanently leaving the relationship, delaying marriage, creating distance."
+      },
+      "title": "Tasks of the Partner"
+    },
+    "position8": {
+      "1": {
+        "text": "Through joint actions, reading the same books. Push yourself into self-development and support the partner’s growth as well."
+      },
+      "11": {
+        "text": "Make every effort: moral, financial, legal and psychological. Not a single moment of rest. You will have to overcome the partner’s resistance."
+      },
+      "12": {
+        "text": "Life is complicated by absurd situations. It tires you out. Gossip from neighbors, interference from parents. This period has karmic meaning. There is no call to do anything here."
+      },
+      "13": {
+        "text": "Use changes, relocations and transformations."
+      },
+      "14": {
+        "text": "Perform the task carefully, cautiously, without activity. Do not overdo it, avoid conflicts, keep what you have."
+      },
+      "15": {
+        "text": "Through temptation, provocations, and sexual moments, this partner does things that are not typical for him/her. Strive for good tasks by indirect means."
+      },
+      "16": {
+        "text": "Through unification and connection to consolidate everyone. A large family/enterprise. By participating in big endeavors. Create!"
+      },
+      "17": {
+        "text": "Improve friendship qualities. Spend all your time with the partner."
+      },
+      "18": {
+        "text": "Support a good relationship through compliments. Through sincerity, kindness and having children."
+      },
+      "19": {
+        "text": "Through personal efforts (talents, abilities), but with keeping personal interests."
+      },
+      "2": {
+        "text": "Gain experience by helping in home affairs and cares. Here support and attention are needed."
+      },
+      "20": {
+        "text": "By creating an official, traditional family, get married to this person."
+      },
+      "21": {
+        "text": "By expanding opportunities to fulfill your own task."
+      },
+      "22": {
+        "text": "No tasks at all."
+      },
+      "3": {
+        "text": "The task is to have children, save money and create an aesthetic environment. Working through these things addresses the task."
+      },
+      "4": {
+        "text": "This person must take responsibility for the relationship. Lead and organize. There is no task to make the relationship official here. The issue is leadership within the pair."
+      },
+      "5": {
+        "text": "Through adherence to moral norms and laws. Through honesty and loyalty to the partner. Good intentions and inner nobility must be present in the relationship."
+      },
+      "6": {
+        "text": "The partner acts as a tool for solving the task."
+      },
+      "7": {
+        "text": "The relationship is short-term. But if one of the partners travels on business trips, it’s possible to tolerate each other. Meetings will be like celebrations. Without business trips, it will be difficult."
+      },
+      "8": {
+        "text": "The need to harmonize this relationship. Do not argue, maintain calmness and equality. Everything on equal terms and shared responsibilities (each partner should work)."
+      },
+      "9": {
+        "text": "The key to the relationship is wisdom. The person must think thoroughly, reflect, gather all his/her life experience and approach the partner with the principle \"don’t jump to conclusions!\""
+      },
+      "title": "How to fulfill the task"
+    }
+  }
+}

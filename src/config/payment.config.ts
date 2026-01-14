@@ -64,7 +64,8 @@ export default registerAs(
   'payment',
   (): PaymentConfig => ({
     defaultGateway:
-      (process.env.PAYMENT_GATEWAY as PaymentGateway) || PaymentGateway.MONOBANK,
+      (process.env.PAYMENT_GATEWAY as PaymentGateway) ||
+      PaymentGateway.MONOBANK,
 
     pricing: {
       standard: parseInt(process.env.CALCULATION_PRICE_STANDARD || '1900', 10),
