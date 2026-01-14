@@ -35,7 +35,7 @@ model Payment {
   id                BigInt    @id @default(autoincrement()) @db.UnsignedBigInt
   calculationId     BigInt?   @unique @map("calculation_id") @db.UnsignedBigInt
   gateway           String    @default("stripe") @db.VarChar(255)
-  gatewayPaymentId  String    @map("gateway_payment_id") @db.VarChar(255)
+  gatewayPaymentId  String?   @map("gateway_payment_id") @db.VarChar(255)
   gatewayCustomerId String?   @map("gateway_customer_id") @db.VarChar(255)
   amount            Int
   currency          String    @default("usd") @db.VarChar(3)

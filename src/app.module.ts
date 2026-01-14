@@ -8,6 +8,7 @@ import { NumerologyModule } from './numerology';
 import { ApiKeysModule } from './api-keys';
 import { CommonModule } from './common';
 import { CalculationsModule } from './calculations';
+import { PaymentsModule } from './payments';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -22,6 +23,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     NumerologyModule,
     ApiKeysModule,
     CalculationsModule,
+    PaymentsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
