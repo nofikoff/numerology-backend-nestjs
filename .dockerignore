@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.local
+*.md
+*.log
+coverage
+.nyc_output
+test
+tests
+*.test.ts
+*.spec.ts
+.vscode
+.idea

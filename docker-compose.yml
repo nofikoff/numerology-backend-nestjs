@@ -1,0 +1,102 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: app.numerology-nestjs
+    restart: unless-stopped
+    working_dir: /app
+    volumes:
+      - ./storage:/app/storage
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=mysql://numerology:${DB_PASSWORD}@mariadb:3306/numerology
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    networks:
+      - numerology_network
+    shm_size: '2gb'
+
+  queue:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: queue.numerology-nestjs
+    restart: unless-stopped
+    working_dir: /app
+    command: ["node", "dist/main", "--queue-worker"]
+    volumes:
+      - ./storage:/app/storage
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=mysql://numerology:${DB_PASSWORD}@mariadb:3306/numerology
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - QUEUE_WORKER=true
+    depends_on:
+      - app
+      - redis
+    networks:
+      - numerology_network
+    shm_size: '2gb'
+
+  mariadb:
+    image: mariadb:10.11
+    container_name: mariadb.numerology
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+      MYSQL_DATABASE: numerology
+      MYSQL_USER: numerology
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - mariadb_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-p${DB_PASSWORD}"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    networks:
+      - numerology_network
+
+  redis:
+    image: redis:alpine
+    container_name: redis.numerology
+    restart: unless-stopped
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+    networks:
+      - numerology_network
+
+  nginx:
+    image: nginx:alpine
+    container_name: nginx.numerology
+    restart: unless-stopped
+    ports:
+      - "8018:80"
+    volumes:
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - app
+    networks:
+      - numerology_network
+
+volumes:
+  mariadb_data:
+  redis_data:
+
+networks:
+  numerology_network:
+    driver: bridge
