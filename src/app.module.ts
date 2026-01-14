@@ -4,6 +4,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { PrismaModule } from './prisma/prisma.module';
 import { I18nModule } from './i18n';
+import { NumerologyModule } from './numerology';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -14,6 +15,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     }),
     PrismaModule,
     I18nModule,
+    NumerologyModule,
   ],
   controllers: [AppController],
   providers: [AppService],
