@@ -15,6 +15,15 @@ services:
       - DATABASE_URL=mysql://numerology:${DB_PASSWORD}@mariadb:3306/numerology
       - REDIS_HOST=redis
       - REDIS_PORT=6379
+      - APP_URL=${APP_URL}
+      - FRONTEND_URL=${FRONTEND_URL}
+      - ALLOWED_FRONTEND_DOMAINS=${ALLOWED_FRONTEND_DOMAINS}
+      - STRIPE_KEY=${STRIPE_KEY}
+      - STRIPE_SECRET=${STRIPE_SECRET}
+      - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET}
+      - MONOBANK_TOKEN=${MONOBANK_TOKEN}
+      - PAYMENT_GATEWAY=${PAYMENT_GATEWAY}
+      - PAYMENT_CURRENCY=${PAYMENT_CURRENCY}
     depends_on:
       mariadb:
         condition: service_healthy
@@ -31,7 +40,7 @@ services:
     container_name: queue.numerology-nestjs
     restart: unless-stopped
     working_dir: /app
-    command: ["node", "dist/main", "--queue-worker"]
+    command: ["node", "dist/src/main", "--queue-worker"]
     volumes:
       - ./storage:/app/storage
     environment:
@@ -40,6 +49,15 @@ services:
       - REDIS_HOST=redis
       - REDIS_PORT=6379
       - QUEUE_WORKER=true
+      - APP_URL=${APP_URL}
+      - FRONTEND_URL=${FRONTEND_URL}
+      - ALLOWED_FRONTEND_DOMAINS=${ALLOWED_FRONTEND_DOMAINS}
+      - STRIPE_KEY=${STRIPE_KEY}
+      - STRIPE_SECRET=${STRIPE_SECRET}
+      - STRIPE_WEBHOOK_SECRET=${STRIPE_WEBHOOK_SECRET}
+      - MONOBANK_TOKEN=${MONOBANK_TOKEN}
+      - PAYMENT_GATEWAY=${PAYMENT_GATEWAY}
+      - PAYMENT_CURRENCY=${PAYMENT_CURRENCY}
     depends_on:
       - app
       - redis
@@ -49,7 +67,7 @@ services:
 
   mariadb:
     image: mariadb:10.11
-    container_name: mariadb.numerology
+    container_name: mariadb.numerology-nestjs
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
@@ -58,6 +76,8 @@ services:
       MYSQL_PASSWORD: ${DB_PASSWORD}
     volumes:
       - mariadb_data:/var/lib/mysql
+    ports:
+      - "3307:3306"
     healthcheck:
       test: ["CMD", "mysqladmin", "ping", "-p${DB_PASSWORD}"]
       interval: 10s
@@ -68,10 +88,12 @@ services:
 
   redis:
     image: redis:alpine
-    container_name: redis.numerology
+    container_name: redis.numerology-nestjs
     restart: unless-stopped
     volumes:
       - redis_data:/data
+    ports:
+      - "6380:6379"
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 10s
@@ -82,10 +104,10 @@ services:
 
   nginx:
     image: nginx:alpine
-    container_name: nginx.numerology
+    container_name: nginx.numerology-nestjs
     restart: unless-stopped
     ports:
-      - "8018:80"
+      - "8019:80"
     volumes:
       - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
     depends_on:

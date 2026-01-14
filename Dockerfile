@@ -31,36 +31,39 @@ RUN fc-cache -f -v
 
 # Set Puppeteer environment variables
 ENV PUPPETEER_SKIP_CHROMIUM_DOWNLOAD=true \
-    PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser \
-    NODE_ENV=production
-
-# Create app user
-RUN addgroup -g 1000 -S app && \
-    adduser -u 1000 -S app -G app
+    PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium-browser
 
 WORKDIR /app
 
 # Copy package files
-COPY --chown=app:app package*.json ./
+COPY --chown=node:node package*.json ./
+COPY --chown=node:node prisma ./prisma/
 
-# Install dependencies
-RUN npm ci --only=production
-
-# Copy application code
-COPY --chown=app:app . .
-
-# Build TypeScript
-RUN npm run build
+# Install all dependencies (including dev for build)
+RUN npm ci
 
 # Generate Prisma client
 RUN npx prisma generate
 
+# Copy application code
+COPY --chown=node:node . .
+
+# Build TypeScript
+RUN npm run build
+
+# Copy generated prisma client to dist for correct path resolution
+RUN cp -r generated dist/
+
+# Remove dev dependencies and set production mode
+RUN npm prune --omit=dev
+ENV NODE_ENV=production
+
 # Change ownership of storage directories
 RUN mkdir -p storage/app/pdfs storage/app/html && \
-    chown -R app:app storage
+    chown -R node:node storage
 
-USER app
+USER node
 
 EXPOSE 3000
 
-CMD ["node", "dist/main"]
+CMD ["node", "dist/src/main"]

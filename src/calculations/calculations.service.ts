@@ -1,6 +1,7 @@
 import { Injectable, NotFoundException, HttpException } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import * as crypto from 'crypto';
+import * as path from 'path';
 import { PrismaService } from '../prisma/prisma.service';
 import { CompatibilityCalculatorService } from '../numerology';
 import { I18nService } from '../i18n';
@@ -108,6 +109,7 @@ export class CalculationsService {
 
   getPdfFullPath(calculation: Calculation): string | null {
     if (!calculation.pdfPath) return null;
-    return calculation.pdfPath;
+    const storagePath = this.configService.get<string>('app.storagePath', 'storage');
+    return path.join(storagePath, 'app', calculation.pdfPath);
   }
 }
