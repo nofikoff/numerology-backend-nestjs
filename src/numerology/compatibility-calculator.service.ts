@@ -244,6 +244,11 @@ export class CompatibilityCalculatorService {
       return number;
     }
 
-    return number > 22 ? number % 22 : number;
+    if (number > 22) {
+      const result = number % 22;
+      return result === 0 ? 22 : result;
+    }
+
+    return number;
   }
 }
