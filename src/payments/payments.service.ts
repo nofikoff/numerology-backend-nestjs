@@ -204,6 +204,62 @@ export class PaymentsService {
     };
   }
 
+  async getPaymentStatusFull(id: bigint): Promise<{
+    status: string;
+    isPaid: boolean;
+    paidAt?: Date;
+    calculationId: number | null;
+    secretCode: string | null;
+    pdfReady: boolean;
+    pdfUrl: string | null;
+    amount: number;
+    currency: string;
+    tier: string;
+  }> {
+    const payment = await this.findById(id);
+
+    if (!payment) {
+      throw new NotFoundException('Payment not found');
+    }
+
+    const calculation = (payment as typeof payment & { calculation?: { secretCode: string | null; pdfPath: string | null } }).calculation;
+
+    let status = payment.status;
+    let isPaid = payment.status === 'completed';
+    let paidAt = payment.paidAt || undefined;
+
+    if (!isPaid && payment.gatewayPaymentId) {
+      const gateway = this.getGateway(payment.gateway);
+      const gatewayStatus = await gateway.getPaymentStatus(payment.gatewayPaymentId);
+
+      if (gatewayStatus.isPaid) {
+        await this.markAsCompleted(payment.id);
+        status = 'completed';
+        isPaid = true;
+        paidAt = gatewayStatus.paidAt;
+      }
+    }
+
+    const appUrl = this.configService.get<string>('app.url', 'http://localhost:3000');
+    const pdfReady = !!calculation?.pdfPath;
+    const pdfUrl = calculation?.secretCode
+      ? `${appUrl}/api/v1/calculations/${calculation.secretCode}/pdf`
+      : null;
+
+    return {
+      status,
+      isPaid,
+      paidAt,
+      calculationId: payment.calculationId ? Number(payment.calculationId) : null,
+      secretCode: calculation?.secretCode || null,
+      pdfReady,
+      pdfUrl,
+      amount: payment.amount,
+      currency: payment.currency,
+      tier: payment.tier,
+    };
+  }
+
   async refund(
     paymentId: bigint,
     amount?: number,

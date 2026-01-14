@@ -236,7 +236,7 @@ export class CompatibilityCalculatorService {
       .reduce((sum, digit) => sum + parseInt(digit, 10), 0);
   }
 
-  private collapseNumbers(number: number): number {
+  collapseNumbers(number: number): number {
     if (number <= 0) {
       while (number <= 0) {
         number += 22;

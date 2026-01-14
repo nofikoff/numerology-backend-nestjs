@@ -1,5 +1,6 @@
 import { IsDateString, IsOptional, IsIn, IsUrl } from 'class-validator';
 import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { IsBeforeToday } from '../../common';
 
 export class CreatePaidCalculationDto {
   @ApiProperty({
@@ -7,6 +8,7 @@ export class CreatePaidCalculationDto {
     example: '1990-05-15',
   })
   @IsDateString()
+  @IsBeforeToday({ message: 'Birth date must be in the past' })
   person1_date: string;
 
   @ApiProperty({
@@ -14,6 +16,7 @@ export class CreatePaidCalculationDto {
     example: '1992-08-20',
   })
   @IsDateString()
+  @IsBeforeToday({ message: 'Birth date must be in the past' })
   person2_date: string;
 
   @ApiProperty({

@@ -8,12 +8,7 @@ import { PrismaModule } from '../prisma/prisma.module';
 import { PdfModule } from '../pdf';
 import { MailModule } from '../mail';
 import { NumerologyModule } from '../numerology';
-
-export const QUEUE_NAMES = {
-  PDF_GENERATION: 'pdf-generation',
-  EMAIL: 'email',
-  PAYMENT_WEBHOOK: 'payment-webhook',
-} as const;
+import { QUEUE_NAMES } from './constants';
 
 @Module({
   imports: [

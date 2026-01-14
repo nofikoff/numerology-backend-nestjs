@@ -1,7 +1,7 @@
 import { Processor, Process, InjectQueue } from '@nestjs/bull';
 import { Logger } from '@nestjs/common';
 import type { Job, Queue } from 'bull';
-import { QUEUE_NAMES } from '../queue.module';
+import { QUEUE_NAMES } from '../constants';
 import { PrismaService } from '../../prisma/prisma.service';
 import { CompatibilityCalculatorService } from '../../numerology';
 import type { PdfGenerationJobData } from './pdf-generation.processor';

@@ -9,14 +9,22 @@ import {
   HttpException,
   ParseIntPipe,
   Logger,
+  Header,
 } from '@nestjs/common';
+import { InjectQueue } from '@nestjs/bull';
 import { ApiTags, ApiOperation, ApiResponse } from '@nestjs/swagger';
 import type { Response } from 'express';
+import type { Queue } from 'bull';
 import * as fs from 'fs';
 
 const HTTP_STATUS_TOO_EARLY = 425;
 import { CalculationsService } from './calculations.service';
+import { PaymentsService } from '../payments/payments.service';
+import { PdfService } from '../pdf';
 import { I18nService } from '../i18n';
+import { QUEUE_NAMES } from '../queue/constants';
+import type { PdfGenerationJobData } from '../queue/processors/pdf-generation.processor';
+import type { EmailJobData } from '../queue/processors/email.processor';
 import {
   CreateFreeCalculationDto,
   CreatePaidCalculationDto,
@@ -30,7 +38,11 @@ export class CalculationsController {
 
   constructor(
     private calculationsService: CalculationsService,
+    private paymentsService: PaymentsService,
+    private pdfService: PdfService,
     private i18n: I18nService,
+    @InjectQueue(QUEUE_NAMES.PDF_GENERATION) private pdfQueue: Queue<PdfGenerationJobData>,
+    @InjectQueue(QUEUE_NAMES.EMAIL) private emailQueue: Queue<EmailJobData>,
   ) {}
 
   @Post('calculate/free')
@@ -50,7 +62,10 @@ export class CalculationsController {
 
       this.logger.log(`Free calculation created: ${calculation.id}`);
 
-      // TODO: Dispatch GeneratePdfReportJob via Bull queue
+      await this.pdfQueue.add({
+        calculationId: Number(calculation.id),
+        locale,
+      });
 
       return {
         success: true,
@@ -97,7 +112,14 @@ export class CalculationsController {
         `Paid calculation created: ${calculation.id}, tier: ${dto.tier}`,
       );
 
-      // TODO: Create payment and checkout session via PaymentsService
+      const { payment, checkoutUrl } = await this.paymentsService.createPayment({
+        calculationId: calculation.id,
+        tier: dto.tier,
+        gateway: this.paymentsService.getAvailableGateways()[0],
+        locale,
+        successUrl: dto.success_url,
+        cancelUrl: dto.cancel_url,
+      });
 
       return {
         success: true,
@@ -106,7 +128,10 @@ export class CalculationsController {
           calculation_id: Number(calculation.id),
           secret_code: calculation.secretCode,
           tier: dto.tier,
-          // payment_id, checkout_url, amount, currency will be added by PaymentsService
+          payment_id: Number(payment.id),
+          checkout_url: checkoutUrl,
+          amount: payment.amount,
+          currency: payment.currency,
         },
       };
     } catch (error) {
@@ -246,14 +271,18 @@ export class CalculationsController {
       await this.calculationsService.updateEmail(calculation.id, dto.email);
     }
 
-    // TODO: Dispatch SendReportEmailJob via Bull queue
+    const locale = calculation.locale || 'en';
+    this.i18n.setLocale(locale);
+
+    await this.emailQueue.add({
+      calculationId: Number(calculation.id),
+      email: dto.email,
+      locale,
+    });
 
     this.logger.log(
       `Email sending scheduled for calculation: ${calculation.id}`,
     );
-
-    const locale = calculation.locale || 'en';
-    this.i18n.setLocale(locale);
 
     return {
       success: true,
@@ -263,6 +292,47 @@ export class CalculationsController {
         email: dto.email,
         pdf_url: this.calculationsService.getPdfUrl(calculation),
       },
+    };
+  }
+
+  @Get('calculations/:secretCode/preview')
+  @ApiOperation({ summary: 'Get HTML preview of the report' })
+  @ApiResponse({ status: 200, description: 'HTML preview' })
+  @ApiResponse({ status: 404, description: 'Calculation not found' })
+  @Header('Content-Type', 'text/html; charset=utf-8')
+  async getHtmlPreview(
+    @Param('secretCode') secretCode: string,
+    @Res() res: Response,
+  ) {
+    if (!/^[a-f0-9]{32}$/.test(secretCode)) {
+      throw new HttpException(
+        { success: false, message: 'Invalid secret code format' },
+        HttpStatus.BAD_REQUEST,
+      );
+    }
+
+    const calculation =
+      await this.calculationsService.findBySecretCode(secretCode);
+
+    if (!calculation) {
+      throw new HttpException(
+        { success: false, message: 'Calculation not found' },
+        HttpStatus.NOT_FOUND,
+      );
+    }
+
+    const html = this.pdfService.renderHtml(calculation);
+    res.send(html);
+  }
+
+  @Get('test')
+  @ApiOperation({ summary: 'Health check endpoint' })
+  @ApiResponse({ status: 200, description: 'API is healthy' })
+  healthCheck() {
+    return {
+      success: true,
+      message: 'API is running',
+      timestamp: new Date().toISOString(),
     };
   }
 }
