@@ -36,3 +36,5 @@ prisma/migrations/*_migration_lock.toml
 # Temporary
 tmp/
 temp/
+
+/generated/prisma

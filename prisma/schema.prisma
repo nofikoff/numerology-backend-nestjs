@@ -1,0 +1,100 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Calculation {
+  id         BigInt    @id @default(autoincrement()) @db.UnsignedBigInt
+  email      String?   @db.VarChar(255)
+  type       String    @db.VarChar(255)
+  person1Date DateTime  @map("person1_date") @db.Date
+  person2Date DateTime  @map("person2_date") @db.Date
+  result     Json?
+  pdfPath    String?   @map("pdf_path") @db.VarChar(255)
+  apiKeyId   BigInt?   @map("api_key_id") @db.UnsignedBigInt
+  locale     String    @default("en") @db.VarChar(5)
+  secretCode String?   @unique @map("secret_code") @db.VarChar(64)
+  createdAt  DateTime  @default(now()) @map("created_at")
+  updatedAt  DateTime  @updatedAt @map("updated_at")
+
+  apiKey          ApiKey?          @relation(fields: [apiKeyId], references: [id], onDelete: SetNull)
+  payment         Payment?
+  analyticsEvents AnalyticsEvent[]
+
+  @@index([type, createdAt])
+  @@index([email, createdAt])
+  @@index([secretCode])
+  @@map("calculations")
+}
+
+model Payment {
+  id                BigInt    @id @default(autoincrement()) @db.UnsignedBigInt
+  calculationId     BigInt?   @unique @map("calculation_id") @db.UnsignedBigInt
+  gateway           String    @default("stripe") @db.VarChar(255)
+  gatewayPaymentId  String    @map("gateway_payment_id") @db.VarChar(255)
+  gatewayCustomerId String?   @map("gateway_customer_id") @db.VarChar(255)
+  amount            Int
+  currency          String    @default("usd") @db.VarChar(3)
+  status            String    @db.VarChar(255)
+  tier              String    @db.VarChar(255)
+  paymentMethodType String?   @map("payment_method_type") @db.VarChar(255)
+  description       String?   @db.Text
+  metadata          Json?
+  refundId          String?   @map("refund_id") @db.VarChar(255)
+  refundAmount      Int?      @map("refund_amount")
+  refundStatus      String?   @map("refund_status") @db.VarChar(255)
+  refundReason      String?   @map("refund_reason") @db.Text
+  paidAt            DateTime? @map("paid_at")
+  failedAt          DateTime? @map("failed_at")
+  refundedAt        DateTime? @map("refunded_at")
+  createdAt         DateTime  @default(now()) @map("created_at")
+  updatedAt         DateTime  @updatedAt @map("updated_at")
+
+  calculation Calculation? @relation(fields: [calculationId], references: [id], onDelete: SetNull)
+
+  @@index([gateway, status])
+  @@index([tier, status])
+  @@index([refundStatus])
+  @@index([paidAt])
+  @@index([createdAt])
+  @@map("payments")
+}
+
+model ApiKey {
+  id         BigInt    @id @default(autoincrement()) @db.UnsignedBigInt
+  name       String    @db.VarChar(255)
+  key        String    @unique @db.VarChar(255)
+  permissions Json?
+  expiresAt  DateTime? @map("expires_at")
+  lastUsedAt DateTime? @map("last_used_at")
+  lastUsedIp String?   @map("last_used_ip") @db.VarChar(255)
+  isActive   Boolean   @default(true) @map("is_active")
+  usageCount Int       @default(0) @map("usage_count")
+  createdAt  DateTime  @default(now()) @map("created_at")
+  updatedAt  DateTime  @updatedAt @map("updated_at")
+
+  calculations Calculation[]
+
+  @@index([key, isActive])
+  @@map("api_keys")
+}
+
+model AnalyticsEvent {
+  id            BigInt    @id @default(autoincrement()) @db.UnsignedBigInt
+  calculationId BigInt?   @map("calculation_id") @db.UnsignedBigInt
+  email         String?   @db.VarChar(255)
+  eventName     String    @map("event_name") @db.VarChar(255)
+  properties    Json?
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  calculation Calculation? @relation(fields: [calculationId], references: [id], onDelete: Cascade)
+
+  @@index([eventName, createdAt])
+  @@index([email, createdAt])
+  @@map("analytics_events")
+}
