@@ -11,6 +11,7 @@ import { CalculationsModule } from './calculations';
 import { PaymentsModule } from './payments';
 import { QueueModule } from './queue';
 import { PdfModule } from './pdf';
+import { MailModule } from './mail';
 import { appConfig, numerologyConfig, paymentConfig } from './config';
 
 @Module({
@@ -28,6 +29,7 @@ import { appConfig, numerologyConfig, paymentConfig } from './config';
     PaymentsModule,
     QueueModule,
     PdfModule,
+    MailModule,
   ],
   controllers: [AppController],
   providers: [AppService],

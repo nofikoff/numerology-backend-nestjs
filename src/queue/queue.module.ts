@@ -6,6 +6,7 @@ import { EmailProcessor } from './processors/email.processor';
 import { PaymentWebhookProcessor } from './processors/payment-webhook.processor';
 import { PrismaModule } from '../prisma/prisma.module';
 import { PdfModule } from '../pdf';
+import { MailModule } from '../mail';
 import { NumerologyModule } from '../numerology';
 
 export const QUEUE_NAMES = {
@@ -33,6 +34,7 @@ export const QUEUE_NAMES = {
     ),
     PrismaModule,
     forwardRef(() => PdfModule),
+    forwardRef(() => MailModule),
     NumerologyModule,
   ],
   providers: [PdfGenerationProcessor, EmailProcessor, PaymentWebhookProcessor],
